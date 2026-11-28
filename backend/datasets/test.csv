@@ -1,0 +1,526 @@
+﻿id,title,text,category,source,group_id
+1,Звернення,Звертаюся до вас: обіцяний дзвінок так і не відбувся,complaint,synthetic,complaint_test_5
+4,Звернення,це тест каналу комунікації. Прошу розглянути повідомлення.,other,synthetic,other_test_3
+7,Звернення,код підтвердження не приходить на телефон. Дякую.,account_issue,synthetic,account_issue_test_5
+9,Звернення,Добрий день! бажаємо приємних вихідних. Дякую.,other,synthetic,other_test_2
+13,Звернення,Звертаюся до вас: не можу завершити сеанс входу,account_issue,synthetic,account_issue_test_0
+14,Звернення,Доброго дня. працівник завершив діалог без попередження,complaint,synthetic,complaint_test_1
+15,Звернення,Вітаю! акаунт тимчасово недоступний через блокування,account_issue,synthetic,account_issue_test_3
+21,Звернення,хочу повідомити новину нашого колективу,other,synthetic,other_test_1
+26,Звернення,не можу завершити сеанс входу. Дякую.,account_issue,synthetic,account_issue_test_0
+34,Звернення,Доброго дня. які типи документів можна завантажувати,information_request,synthetic,information_request_test_5
+47,Звернення,Добрий день! чи підтримується браузер Firefox,information_request,synthetic,information_request_test_2
+53,Звернення,Доброго дня. надсилаю резюме на вакансію. Дякую.,other,synthetic,other_test_5
+57,Звернення,Звертаюся до вас: варто додати можливість групового редагування. Дякую.,suggestion,synthetic,suggestion_test_5
+58,Звернення,Вітаю! які типи документів можна завантажувати,information_request,synthetic,information_request_test_5
+82,Звернення,Вітаю! знижка не врахована в рахунку. Дякую.,billing,synthetic,billing_test_4
+83,Звернення,Звертаюся до вас: акаунт тимчасово недоступний через блокування. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_3
+84,Звернення,пошук повертає порожні результати. Дякую.,technical_issue,synthetic,technical_issue_test_0
+92,Звернення,Вітаю! незадоволений тим як розглянули заявку. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_0
+96,Звернення,Вітаю! не можу завершити сеанс входу. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_0
+106,Звернення,Вітаю! обіцяний дзвінок так і не відбувся,complaint,synthetic,complaint_test_5
+109,Звернення,не можу провести оплату карткою. Дякую.,billing,synthetic,billing_test_5
+124,Звернення,Звертаюся до вас: хочу відновити доступ до акаунта. Дякую.,account_issue,synthetic,account_issue_test_2
+140,Звернення,варто додати можливість групового редагування. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_5
+149,Звернення,дякую за приділений час. Прошу розглянути повідомлення.,other,synthetic,other_test_4
+158,Звернення,Доброго дня. потрібен документ про здійснений платіж,billing,synthetic,billing_test_1
+173,Звернення,Добрий день! було б корисно додати шаблони звернень. Дякую.,suggestion,synthetic,suggestion_test_1
+181,Звернення,Вітаю! звіт формується без даних. Дякую.,technical_issue,synthetic,technical_issue_test_3
+188,Звернення,Вітаю! платіж завис у статусі очікування. Дякую.,billing,synthetic,billing_test_2
+189,Звернення,Добрий день! обіцяний дзвінок так і не відбувся. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_5
+197,Звернення,Добрий день! скарга залишилася без відповіді,complaint,synthetic,complaint_test_4
+198,Звернення,Добрий день! сума в рахунку не збігається з ціною. Прошу розглянути повідомлення.,billing,synthetic,billing_test_0
+200,Звернення,Вітаю! як переглянути список повідомлень. Дякую.,information_request,synthetic,information_request_test_3
+209,Звернення,платіж завис у статусі очікування. Прошу розглянути повідомлення.,billing,synthetic,billing_test_2
+212,Звернення,які типи документів можна завантажувати,information_request,synthetic,information_request_test_5
+218,Звернення,Доброго дня. сервер не відповідає на запити. Дякую.,technical_issue,synthetic,technical_issue_test_5
+229,Звернення,Доброго дня. працівник відмовився розглядати скаргу. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_3
+232,Звернення,Вітаю! звіт формується без даних,technical_issue,synthetic,technical_issue_test_3
+239,Звернення,Звертаюся до вас: було б корисно додати шаблони звернень,suggestion,synthetic,suggestion_test_1
+251,Звернення,Доброго дня. потрібно прив’язати новий телефон до акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_4
+257,Звернення,Доброго дня. скільки часу зазвичай займає розгляд. Дякую.,information_request,synthetic,information_request_test_4
+261,Звернення,варто додати можливість групового редагування. Дякую.,suggestion,synthetic,suggestion_test_5
+263,Звернення,Добрий день! пропоную додати автоматичні звіти. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_3
+264,Звернення,Доброго дня. було б корисно додати шаблони звернень. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_1
+265,Звернення,Добрий день! надсилаю резюме на вакансію,other,synthetic,other_test_5
+266,Звернення,Добрий день! мою проблему ігнорують уже тиждень. Дякую.,complaint,synthetic,complaint_test_2
+271,Звернення,Звертаюся до вас: як правильно заповнювати форму звернення. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_1
+275,Звернення,Добрий день! як правильно заповнювати форму звернення. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_1
+277,Звернення,Вітаю! варто додати можливість групового редагування. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_5
+278,Звернення,Добрий день! платіж відхилено банком. Дякую.,billing,synthetic,billing_test_3
+283,Звернення,Доброго дня. працівник завершив діалог без попередження. Дякую.,complaint,synthetic,complaint_test_1
+284,Звернення,Звертаюся до вас: які типи документів можна завантажувати. Дякую.,information_request,synthetic,information_request_test_5
+287,Звернення,Звертаюся до вас: потрібно прив’язати новий телефон до акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_4
+294,Звернення,Вітаю! пропоную додати автоматичні звіти. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_3
+309,Звернення,було б корисно додати шаблони звернень. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_1
+310,Звернення,Добрий день! обіцяний дзвінок так і не відбувся. Дякую.,complaint,synthetic,complaint_test_5
+312,Звернення,Доброго дня. код підтвердження не приходить на телефон. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_5
+314,Звернення,незадоволений тим як розглянули заявку. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_0
+321,Звернення,Вітаю! помилка при відкритті документа. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_1
+325,Звернення,Доброго дня. потрібно оновити адресу пошти в профілі. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_1
+330,Звернення,Доброго дня. як переключити мову меню,information_request,synthetic,information_request_test_0
+342,Звернення,Звертаюся до вас: хочу запропонувати новий дизайн сторінки. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_0
+344,Звернення,чи підтримується браузер Firefox. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_2
+348,Звернення,Добрий день! як переглянути список повідомлень. Дякую.,information_request,synthetic,information_request_test_3
+356,Звернення,Добрий день! хочу запропонувати новий дизайн сторінки. Дякую.,suggestion,synthetic,suggestion_test_0
+357,Звернення,було б добре мати компактний режим таблиці,suggestion,synthetic,suggestion_test_4
+359,Звернення,Вітаю! варто додати можливість групового редагування,suggestion,synthetic,suggestion_test_5
+365,Звернення,Доброго дня. потрібно оновити адресу пошти в профілі,account_issue,synthetic,account_issue_test_1
+369,Звернення,Вітаю! мою проблему ігнорують уже тиждень,complaint,synthetic,complaint_test_2
+372,Звернення,Добрий день! зникли записи після синхронізації. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_2
+373,Звернення,Добрий день! хочу відновити доступ до акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_2
+374,Звернення,Вітаю! пошук повертає порожні результати. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_0
+380,Звернення,Звертаюся до вас: сервер не відповідає на запити,technical_issue,synthetic,technical_issue_test_5
+384,Звернення,Звертаюся до вас: варто додати можливість групового редагування,suggestion,synthetic,suggestion_test_5
+387,Звернення,Доброго дня. платіж відхилено банком. Дякую.,billing,synthetic,billing_test_3
+388,Звернення,Добрий день! це тест каналу комунікації. Дякую.,other,synthetic,other_test_3
+394,Звернення,Доброго дня. зникли записи після синхронізації. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_2
+398,Звернення,Вітаю! пропоную додати автоматичні звіти. Дякую.,suggestion,synthetic,suggestion_test_3
+411,Звернення,Доброго дня. варто додати можливість групового редагування. Дякую.,suggestion,synthetic,suggestion_test_5
+415,Звернення,Доброго дня. акаунт тимчасово недоступний через блокування. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_3
+418,Звернення,Вітаю! зникли записи після синхронізації. Дякую.,technical_issue,synthetic,technical_issue_test_2
+419,Звернення,Доброго дня. пошук повертає порожні результати. Дякую.,technical_issue,synthetic,technical_issue_test_0
+420,Звернення,сервер не відповідає на запити,technical_issue,synthetic,technical_issue_test_5
+430,Звернення,Доброго дня. обіцяний дзвінок так і не відбувся. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_5
+442,Звернення,Добрий день! хочу запропонувати новий дизайн сторінки. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_0
+444,Звернення,незадоволений тим як розглянули заявку. Дякую.,complaint,synthetic,complaint_test_0
+445,Звернення,Вітаю! як правильно заповнювати форму звернення. Дякую.,information_request,synthetic,information_request_test_1
+450,Звернення,Звертаюся до вас: знижка не врахована в рахунку,billing,synthetic,billing_test_4
+459,Звернення,знижка не врахована в рахунку. Прошу розглянути повідомлення.,billing,synthetic,billing_test_4
+462,Звернення,Добрий день! пошук повертає порожні результати. Дякую.,technical_issue,synthetic,technical_issue_test_0
+465,Звернення,Вітаю! скарга залишилася без відповіді,complaint,synthetic,complaint_test_4
+470,Звернення,Вітаю! зникли записи після синхронізації. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_2
+472,Звернення,Доброго дня. працівник завершив діалог без попередження. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_1
+473,Звернення,Добрий день! обіцяний дзвінок так і не відбувся,complaint,synthetic,complaint_test_5
+492,Звернення,Звертаюся до вас: прошу не враховувати випадково відправлений лист. Прошу розглянути повідомлення.,other,synthetic,other_test_0
+493,Звернення,Вітаю! незадоволений тим як розглянули заявку. Дякую.,complaint,synthetic,complaint_test_0
+501,Звернення,Звертаюся до вас: дякую за приділений час. Дякую.,other,synthetic,other_test_4
+503,Звернення,Вітаю! скарга залишилася без відповіді. Дякую.,complaint,synthetic,complaint_test_4
+520,Звернення,Добрий день! платіж завис у статусі очікування. Дякую.,billing,synthetic,billing_test_2
+522,Звернення,Звертаюся до вас: прошу не враховувати випадково відправлений лист,other,synthetic,other_test_0
+526,Звернення,Вітаю! працівник завершив діалог без попередження. Дякую.,complaint,synthetic,complaint_test_1
+528,Звернення,бажаємо приємних вихідних. Дякую.,other,synthetic,other_test_2
+531,Звернення,платіж відхилено банком. Прошу розглянути повідомлення.,billing,synthetic,billing_test_3
+545,Звернення,Звертаюся до вас: працівник відмовився розглядати скаргу,complaint,synthetic,complaint_test_3
+559,Звернення,Вітаю! сервер не відповідає на запити. Дякую.,technical_issue,synthetic,technical_issue_test_5
+563,Звернення,Доброго дня. працівник відмовився розглядати скаргу,complaint,synthetic,complaint_test_3
+572,Звернення,Добрий день! це тест каналу комунікації,other,synthetic,other_test_3
+575,Звернення,Вітаю! було б корисно додати шаблони звернень,suggestion,synthetic,suggestion_test_1
+580,Звернення,Добрий день! не можу завершити сеанс входу,account_issue,synthetic,account_issue_test_0
+589,Звернення,Доброго дня. хочу повідомити новину нашого колективу,other,synthetic,other_test_1
+593,Звернення,Звертаюся до вас: зникли записи після синхронізації. Дякую.,technical_issue,synthetic,technical_issue_test_2
+603,Звернення,Звертаюся до вас: помилка при відкритті документа. Дякую.,technical_issue,synthetic,technical_issue_test_1
+610,Звернення,Добрий день! платіж відхилено банком,billing,synthetic,billing_test_3
+611,Звернення,не можу провести оплату карткою. Прошу розглянути повідомлення.,billing,synthetic,billing_test_5
+615,Звернення,Звертаюся до вас: скільки часу зазвичай займає розгляд. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_4
+616,Звернення,Доброго дня. чи підтримується браузер Firefox,information_request,synthetic,information_request_test_2
+621,Звернення,Добрий день! платіж відхилено банком. Прошу розглянути повідомлення.,billing,synthetic,billing_test_3
+629,Звернення,Вітаю! як переключити мову меню. Дякую.,information_request,synthetic,information_request_test_0
+631,Звернення,Доброго дня. не можу провести оплату карткою. Прошу розглянути повідомлення.,billing,synthetic,billing_test_5
+634,Звернення,Доброго дня. потрібен документ про здійснений платіж. Прошу розглянути повідомлення.,billing,synthetic,billing_test_1
+637,Звернення,Звертаюся до вас: скарга залишилася без відповіді,complaint,synthetic,complaint_test_4
+643,Звернення,Звертаюся до вас: працівник завершив діалог без попередження,complaint,synthetic,complaint_test_1
+646,Звернення,Вітаю! потрібен документ про здійснений платіж. Прошу розглянути повідомлення.,billing,synthetic,billing_test_1
+647,Звернення,Добрий день! прошу не враховувати випадково відправлений лист,other,synthetic,other_test_0
+659,Звернення,Вітаю! було б корисно додати шаблони звернень. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_1
+673,Звернення,Добрий день! незадоволений тим як розглянули заявку. Дякую.,complaint,synthetic,complaint_test_0
+674,Звернення,акаунт тимчасово недоступний через блокування. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_3
+676,Звернення,Доброго дня. як правильно заповнювати форму звернення. Дякую.,information_request,synthetic,information_request_test_1
+677,Звернення,Звертаюся до вас: працівник відмовився розглядати скаргу. Дякую.,complaint,synthetic,complaint_test_3
+682,Звернення,прошу не враховувати випадково відправлений лист. Прошу розглянути повідомлення.,other,synthetic,other_test_0
+684,Звернення,Вітаю! бажаємо приємних вихідних. Дякую.,other,synthetic,other_test_2
+714,Звернення,було б корисно додати шаблони звернень. Дякую.,suggestion,synthetic,suggestion_test_1
+720,Звернення,Звертаюся до вас: сума в рахунку не збігається з ціною,billing,synthetic,billing_test_0
+723,Звернення,Доброго дня. дякую за приділений час. Прошу розглянути повідомлення.,other,synthetic,other_test_4
+742,Звернення,Доброго дня. хочу повідомити новину нашого колективу. Дякую.,other,synthetic,other_test_1
+760,Звернення,Добрий день! хочу відновити доступ до акаунта,account_issue,synthetic,account_issue_test_2
+762,Звернення,Вітаю! це тест каналу комунікації. Прошу розглянути повідомлення.,other,synthetic,other_test_3
+771,Звернення,Доброго дня. помилка при відкритті документа. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_1
+785,Звернення,Звертаюся до вас: не можу провести оплату карткою. Прошу розглянути повідомлення.,billing,synthetic,billing_test_5
+788,Звернення,Звертаюся до вас: бажаємо приємних вихідних. Прошу розглянути повідомлення.,other,synthetic,other_test_2
+789,Звернення,Вітаю! мою проблему ігнорують уже тиждень. Дякую.,complaint,synthetic,complaint_test_2
+792,Звернення,Доброго дня. знижка не врахована в рахунку,billing,synthetic,billing_test_4
+807,Звернення,Звертаюся до вас: пошук повертає порожні результати. Дякую.,technical_issue,synthetic,technical_issue_test_0
+813,Звернення,як правильно заповнювати форму звернення. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_1
+814,Звернення,Вітаю! прошу не враховувати випадково відправлений лист. Прошу розглянути повідомлення.,other,synthetic,other_test_0
+815,Звернення,Доброго дня. пропоную додати автоматичні звіти. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_3
+816,Звернення,Звертаюся до вас: платіж відхилено банком. Прошу розглянути повідомлення.,billing,synthetic,billing_test_3
+824,Звернення,Звертаюся до вас: пошук повертає порожні результати. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_0
+837,Звернення,Звертаюся до вас: акаунт тимчасово недоступний через блокування. Дякую.,account_issue,synthetic,account_issue_test_3
+838,Звернення,Звертаюся до вас: пошук повертає порожні результати,technical_issue,synthetic,technical_issue_test_0
+839,Звернення,Вітаю! надсилаю резюме на вакансію. Дякую.,other,synthetic,other_test_5
+845,Звернення,скарга залишилася без відповіді. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_4
+857,Звернення,Звертаюся до вас: бажаємо приємних вихідних. Дякую.,other,synthetic,other_test_2
+878,Звернення,Доброго дня. незадоволений тим як розглянули заявку. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_0
+880,Звернення,Добрий день! бажаємо приємних вихідних. Прошу розглянути повідомлення.,other,synthetic,other_test_2
+890,Звернення,Доброго дня. незадоволений тим як розглянули заявку,complaint,synthetic,complaint_test_0
+911,Звернення,Вітаю! потрібно оновити адресу пошти в профілі,account_issue,synthetic,account_issue_test_1
+932,Звернення,хочу запропонувати новий дизайн сторінки,suggestion,synthetic,suggestion_test_0
+936,Звернення,чи підтримується браузер Firefox. Дякую.,information_request,synthetic,information_request_test_2
+941,Звернення,Добрий день! варто додати можливість групового редагування. Дякую.,suggestion,synthetic,suggestion_test_5
+966,Звернення,Доброго дня. не можу провести оплату карткою,billing,synthetic,billing_test_5
+967,Звернення,Вітаю! як переглянути список повідомлень. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_3
+974,Звернення,Звертаюся до вас: було б корисно додати шаблони звернень. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_1
+977,Звернення,Доброго дня. зникли записи після синхронізації,technical_issue,synthetic,technical_issue_test_2
+985,Звернення,Звертаюся до вас: пропоную додати автоматичні звіти,suggestion,synthetic,suggestion_test_3
+991,Звернення,Звертаюся до вас: потрібно прив’язати новий телефон до акаунта. Дякую.,account_issue,synthetic,account_issue_test_4
+993,Звернення,Доброго дня. це тест каналу комунікації. Дякую.,other,synthetic,other_test_3
+995,Звернення,Вітаю! акаунт тимчасово недоступний через блокування. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_3
+999,Звернення,Вітаю! не можу провести оплату карткою. Дякую.,billing,synthetic,billing_test_5
+1009,Звернення,Доброго дня. помилка при відкритті документа,technical_issue,synthetic,technical_issue_test_1
+1010,Звернення,Звертаюся до вас: мою проблему ігнорують уже тиждень. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_2
+1017,Звернення,Вітаю! скільки часу зазвичай займає розгляд,information_request,synthetic,information_request_test_4
+1019,Звернення,Звертаюся до вас: зникли записи після синхронізації. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_2
+1025,Звернення,Вітаю! код підтвердження не приходить на телефон,account_issue,synthetic,account_issue_test_5
+1035,Звернення,Добрий день! це тест каналу комунікації. Прошу розглянути повідомлення.,other,synthetic,other_test_3
+1044,Звернення,обіцяний дзвінок так і не відбувся,complaint,synthetic,complaint_test_5
+1050,Звернення,Доброго дня. скарга залишилася без відповіді. Дякую.,complaint,synthetic,complaint_test_4
+1053,Звернення,Добрий день! потрібно оновити адресу пошти в профілі. Дякую.,account_issue,synthetic,account_issue_test_1
+1070,Звернення,Вітаю! мою проблему ігнорують уже тиждень. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_2
+1071,Звернення,Добрий день! хотілося б бачити сповіщення на телефоні,suggestion,synthetic,suggestion_test_2
+1073,Звернення,потрібен документ про здійснений платіж. Дякую.,billing,synthetic,billing_test_1
+1074,Звернення,Вітаю! обіцяний дзвінок так і не відбувся. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_5
+1095,Звернення,Добрий день! хочу запропонувати новий дизайн сторінки,suggestion,synthetic,suggestion_test_0
+1099,Звернення,помилка при відкритті документа,technical_issue,synthetic,technical_issue_test_1
+1110,Звернення,Добрий день! пошук повертає порожні результати. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_0
+1112,Звернення,Добрий день! знижка не врахована в рахунку,billing,synthetic,billing_test_4
+1116,Звернення,Доброго дня. обіцяний дзвінок так і не відбувся. Дякую.,complaint,synthetic,complaint_test_5
+1122,Звернення,Добрий день! хочу повідомити новину нашого колективу. Прошу розглянути повідомлення.,other,synthetic,other_test_1
+1131,Звернення,Вітаю! потрібно прив’язати новий телефон до акаунта,account_issue,synthetic,account_issue_test_4
+1133,Звернення,Добрий день! які типи документів можна завантажувати. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_5
+1141,Звернення,Доброго дня. платіж завис у статусі очікування. Дякую.,billing,synthetic,billing_test_2
+1151,Звернення,Вітаю! помилка при відкритті документа,technical_issue,synthetic,technical_issue_test_1
+1155,Звернення,код підтвердження не приходить на телефон,account_issue,synthetic,account_issue_test_5
+1165,Звернення,Доброго дня. хотілося б бачити сповіщення на телефоні. Дякую.,suggestion,synthetic,suggestion_test_2
+1167,Звернення,працівник відмовився розглядати скаргу. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_3
+1170,Звернення,Звертаюся до вас: код підтвердження не приходить на телефон. Дякую.,account_issue,synthetic,account_issue_test_5
+1173,Звернення,Звертаюся до вас: пропоную додати автоматичні звіти. Дякую.,suggestion,synthetic,suggestion_test_3
+1178,Звернення,Добрий день! хочу повідомити новину нашого колективу. Дякую.,other,synthetic,other_test_1
+1183,Звернення,Вітаю! потрібно прив’язати новий телефон до акаунта. Дякую.,account_issue,synthetic,account_issue_test_4
+1188,Звернення,Доброго дня. знижка не врахована в рахунку. Прошу розглянути повідомлення.,billing,synthetic,billing_test_4
+1195,Звернення,Добрий день! зникли записи після синхронізації. Дякую.,technical_issue,synthetic,technical_issue_test_2
+1201,Звернення,Вітаю! хочу повідомити новину нашого колективу. Дякую.,other,synthetic,other_test_1
+1205,Звернення,не можу завершити сеанс входу,account_issue,synthetic,account_issue_test_0
+1209,Звернення,потрібен документ про здійснений платіж. Прошу розглянути повідомлення.,billing,synthetic,billing_test_1
+1217,Звернення,Добрий день! хотілося б бачити сповіщення на телефоні. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_2
+1221,Звернення,Доброго дня. хотілося б бачити сповіщення на телефоні. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_2
+1222,Звернення,Вітаю! це тест каналу комунікації. Дякую.,other,synthetic,other_test_3
+1229,Звернення,Звертаюся до вас: не можу завершити сеанс входу. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_0
+1261,Звернення,скільки часу зазвичай займає розгляд. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_4
+1262,Звернення,Добрий день! не можу провести оплату карткою. Прошу розглянути повідомлення.,billing,synthetic,billing_test_5
+1274,Звернення,Добрий день! скільки часу зазвичай займає розгляд. Дякую.,information_request,synthetic,information_request_test_4
+1275,Звернення,Доброго дня. знижка не врахована в рахунку. Дякую.,billing,synthetic,billing_test_4
+1287,Звернення,Звертаюся до вас: дякую за приділений час. Прошу розглянути повідомлення.,other,synthetic,other_test_4
+1289,Звернення,працівник відмовився розглядати скаргу. Дякую.,complaint,synthetic,complaint_test_3
+1290,Звернення,сервер не відповідає на запити. Дякую.,technical_issue,synthetic,technical_issue_test_5
+1292,Звернення,Добрий день! звіт формується без даних,technical_issue,synthetic,technical_issue_test_3
+1312,Звернення,Доброго дня. мою проблему ігнорують уже тиждень. Дякую.,complaint,synthetic,complaint_test_2
+1313,Звернення,Доброго дня. хочу відновити доступ до акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_2
+1319,Звернення,Вітаю! бажаємо приємних вихідних,other,synthetic,other_test_2
+1320,Звернення,Вітаю! платіж відхилено банком. Прошу розглянути повідомлення.,billing,synthetic,billing_test_3
+1350,Звернення,Доброго дня. звіт формується без даних. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_3
+1357,Звернення,Вітаю! після запуску бачу білий екран. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_4
+1362,Звернення,потрібно прив’язати новий телефон до акаунта. Дякую.,account_issue,synthetic,account_issue_test_4
+1366,Звернення,Доброго дня. чи підтримується браузер Firefox. Дякую.,information_request,synthetic,information_request_test_2
+1374,Звернення,Вітаю! після запуску бачу білий екран. Дякую.,technical_issue,synthetic,technical_issue_test_4
+1417,Звернення,Добрий день! пропоную додати автоматичні звіти,suggestion,synthetic,suggestion_test_3
+1418,Звернення,потрібно прив’язати новий телефон до акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_4
+1427,Звернення,Звертаюся до вас: пропоную додати автоматичні звіти. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_3
+1428,Звернення,Звертаюся до вас: чи підтримується браузер Firefox,information_request,synthetic,information_request_test_2
+1436,Звернення,Звертаюся до вас: не можу завершити сеанс входу. Дякую.,account_issue,synthetic,account_issue_test_0
+1438,Звернення,Вітаю! працівник завершив діалог без попередження,complaint,synthetic,complaint_test_1
+1439,Звернення,Доброго дня. було б добре мати компактний режим таблиці. Дякую.,suggestion,synthetic,suggestion_test_4
+1443,Звернення,Доброго дня. сервер не відповідає на запити,technical_issue,synthetic,technical_issue_test_5
+1446,Звернення,Звертаюся до вас: мою проблему ігнорують уже тиждень,complaint,synthetic,complaint_test_2
+1447,Звернення,Вітаю! було б добре мати компактний режим таблиці. Дякую.,suggestion,synthetic,suggestion_test_4
+1449,Звернення,мою проблему ігнорують уже тиждень. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_2
+1460,Звернення,незадоволений тим як розглянули заявку,complaint,synthetic,complaint_test_0
+1471,Звернення,Добрий день! надсилаю резюме на вакансію. Прошу розглянути повідомлення.,other,synthetic,other_test_5
+1473,Звернення,Доброго дня. потрібно оновити адресу пошти в профілі. Дякую.,account_issue,synthetic,account_issue_test_1
+1475,Звернення,хотілося б бачити сповіщення на телефоні. Дякую.,suggestion,synthetic,suggestion_test_2
+1477,Звернення,Доброго дня. акаунт тимчасово недоступний через блокування,account_issue,synthetic,account_issue_test_3
+1492,Звернення,Добрий день! варто додати можливість групового редагування,suggestion,synthetic,suggestion_test_5
+1514,Звернення,обіцяний дзвінок так і не відбувся. Дякую.,complaint,synthetic,complaint_test_5
+1517,Звернення,хочу відновити доступ до акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_2
+1526,Звернення,Добрий день! код підтвердження не приходить на телефон. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_5
+1537,Звернення,Доброго дня. акаунт тимчасово недоступний через блокування. Дякую.,account_issue,synthetic,account_issue_test_3
+1542,Звернення,Вітаю! знижка не врахована в рахунку. Прошу розглянути повідомлення.,billing,synthetic,billing_test_4
+1546,Звернення,Вітаю! як переглянути список повідомлень,information_request,synthetic,information_request_test_3
+1556,Звернення,Вітаю! прошу не враховувати випадково відправлений лист. Дякую.,other,synthetic,other_test_0
+1591,Звернення,Добрий день! потрібно прив’язати новий телефон до акаунта,account_issue,synthetic,account_issue_test_4
+1593,Звернення,Доброго дня. як переглянути список повідомлень. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_3
+1617,Звернення,Звертаюся до вас: як переглянути список повідомлень. Дякую.,information_request,synthetic,information_request_test_3
+1621,Звернення,Вітаю! як правильно заповнювати форму звернення. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_1
+1627,Звернення,Вітаю! було б добре мати компактний режим таблиці,suggestion,synthetic,suggestion_test_4
+1632,Звернення,Добрий день! скарга залишилася без відповіді. Дякую.,complaint,synthetic,complaint_test_4
+1647,Звернення,Доброго дня. хочу повідомити новину нашого колективу. Прошу розглянути повідомлення.,other,synthetic,other_test_1
+1650,Звернення,Добрий день! сервер не відповідає на запити,technical_issue,synthetic,technical_issue_test_5
+1666,Звернення,Вітаю! потрібно оновити адресу пошти в профілі. Дякую.,account_issue,synthetic,account_issue_test_1
+1667,Звернення,Вітаю! сума в рахунку не збігається з ціною. Дякую.,billing,synthetic,billing_test_0
+1672,Звернення,Добрий день! після запуску бачу білий екран. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_4
+1673,Звернення,Добрий день! потрібно оновити адресу пошти в профілі. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_1
+1674,Звернення,пропоную додати автоматичні звіти. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_3
+1679,Звернення,Доброго дня. пошук повертає порожні результати. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_0
+1692,Звернення,працівник відмовився розглядати скаргу,complaint,synthetic,complaint_test_3
+1712,Звернення,дякую за приділений час,other,synthetic,other_test_4
+1722,Звернення,Доброго дня. обіцяний дзвінок так і не відбувся,complaint,synthetic,complaint_test_5
+1730,Звернення,Звертаюся до вас: після запуску бачу білий екран,technical_issue,synthetic,technical_issue_test_4
+1742,Звернення,Вітаю! це тест каналу комунікації,other,synthetic,other_test_3
+1765,Звернення,Добрий день! які типи документів можна завантажувати,information_request,synthetic,information_request_test_5
+1769,Звернення,Вітаю! працівник завершив діалог без попередження. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_1
+1771,Звернення,зникли записи після синхронізації. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_2
+1777,Звернення,Добрий день! незадоволений тим як розглянули заявку,complaint,synthetic,complaint_test_0
+1789,Звернення,Звертаюся до вас: які типи документів можна завантажувати. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_5
+1793,Звернення,Доброго дня. які типи документів можна завантажувати. Дякую.,information_request,synthetic,information_request_test_5
+1794,Звернення,Звертаюся до вас: платіж завис у статусі очікування. Прошу розглянути повідомлення.,billing,synthetic,billing_test_2
+1797,Звернення,Вітаю! хочу запропонувати новий дизайн сторінки,suggestion,synthetic,suggestion_test_0
+1824,Звернення,як переключити мову меню. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_0
+1831,Звернення,Звертаюся до вас: хочу повідомити новину нашого колективу. Дякую.,other,synthetic,other_test_1
+1834,Звернення,Добрий день! акаунт тимчасово недоступний через блокування,account_issue,synthetic,account_issue_test_3
+1835,Звернення,які типи документів можна завантажувати. Дякую.,information_request,synthetic,information_request_test_5
+1861,Звернення,як переключити мову меню. Дякую.,information_request,synthetic,information_request_test_0
+1863,Звернення,як переглянути список повідомлень,information_request,synthetic,information_request_test_3
+1865,Звернення,Вітаю! хочу повідомити новину нашого колективу. Прошу розглянути повідомлення.,other,synthetic,other_test_1
+1866,Звернення,Добрий день! акаунт тимчасово недоступний через блокування. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_3
+1872,Звернення,Добрий день! як переглянути список повідомлень. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_3
+1889,Звернення,Доброго дня. надсилаю резюме на вакансію. Прошу розглянути повідомлення.,other,synthetic,other_test_5
+1894,Звернення,потрібно оновити адресу пошти в профілі,account_issue,synthetic,account_issue_test_1
+1895,Звернення,Доброго дня. після запуску бачу білий екран,technical_issue,synthetic,technical_issue_test_4
+1906,Звернення,помилка при відкритті документа. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_1
+1920,Звернення,Добрий день! після запуску бачу білий екран,technical_issue,synthetic,technical_issue_test_4
+1929,Звернення,Вітаю! хочу відновити доступ до акаунта. Дякую.,account_issue,synthetic,account_issue_test_2
+1930,Звернення,Доброго дня. звіт формується без даних,technical_issue,synthetic,technical_issue_test_3
+1941,Звернення,Звертаюся до вас: чи підтримується браузер Firefox. Дякую.,information_request,synthetic,information_request_test_2
+1946,Звернення,звіт формується без даних,technical_issue,synthetic,technical_issue_test_3
+1953,Звернення,Доброго дня. як правильно заповнювати форму звернення,information_request,synthetic,information_request_test_1
+1956,Звернення,сума в рахунку не збігається з ціною,billing,synthetic,billing_test_0
+1958,Звернення,Добрий день! чи підтримується браузер Firefox. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_2
+1969,Звернення,Доброго дня. було б добре мати компактний режим таблиці. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_4
+1980,Звернення,Звертаюся до вас: хочу відновити доступ до акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_2
+1990,Звернення,Добрий день! варто додати можливість групового редагування. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_5
+1993,Звернення,Звертаюся до вас: знижка не врахована в рахунку. Дякую.,billing,synthetic,billing_test_4
+1995,Звернення,платіж відхилено банком,billing,synthetic,billing_test_3
+1997,Звернення,потрібен документ про здійснений платіж,billing,synthetic,billing_test_1
+2000,Звернення,Звертаюся до вас: надсилаю резюме на вакансію. Прошу розглянути повідомлення.,other,synthetic,other_test_5
+2003,Звернення,Звертаюся до вас: це тест каналу комунікації. Дякую.,other,synthetic,other_test_3
+2005,Звернення,акаунт тимчасово недоступний через блокування. Дякую.,account_issue,synthetic,account_issue_test_3
+2013,Звернення,Доброго дня. було б добре мати компактний режим таблиці,suggestion,synthetic,suggestion_test_4
+2027,Звернення,Добрий день! було б добре мати компактний режим таблиці,suggestion,synthetic,suggestion_test_4
+2037,Звернення,Звертаюся до вас: хочу запропонувати новий дизайн сторінки. Дякую.,suggestion,synthetic,suggestion_test_0
+2043,Звернення,Звертаюся до вас: надсилаю резюме на вакансію. Дякую.,other,synthetic,other_test_5
+2052,Звернення,хочу відновити доступ до акаунта. Дякую.,account_issue,synthetic,account_issue_test_2
+2054,Звернення,Звертаюся до вас: скарга залишилася без відповіді. Дякую.,complaint,synthetic,complaint_test_4
+2060,Звернення,звіт формується без даних. Дякую.,technical_issue,synthetic,technical_issue_test_3
+2061,Звернення,Добрий день! потрібен документ про здійснений платіж,billing,synthetic,billing_test_1
+2063,Звернення,Звертаюся до вас: хотілося б бачити сповіщення на телефоні. Дякую.,suggestion,synthetic,suggestion_test_2
+2073,Звернення,Добрий день! було б корисно додати шаблони звернень,suggestion,synthetic,suggestion_test_1
+2075,Звернення,Вітаю! потрібен документ про здійснений платіж. Дякую.,billing,synthetic,billing_test_1
+2081,Звернення,Добрий день! потрібно оновити адресу пошти в профілі,account_issue,synthetic,account_issue_test_1
+2101,Звернення,Добрий день! сервер не відповідає на запити. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_5
+2108,Звернення,Добрий день! знижка не врахована в рахунку. Прошу розглянути повідомлення.,billing,synthetic,billing_test_4
+2114,Звернення,Звертаюся до вас: знижка не врахована в рахунку. Прошу розглянути повідомлення.,billing,synthetic,billing_test_4
+2119,Звернення,Вітаю! хочу повідомити новину нашого колективу,other,synthetic,other_test_1
+2120,Звернення,хочу повідомити новину нашого колективу. Прошу розглянути повідомлення.,other,synthetic,other_test_1
+2123,Звернення,надсилаю резюме на вакансію,other,synthetic,other_test_5
+2128,Звернення,Доброго дня. було б корисно додати шаблони звернень. Дякую.,suggestion,synthetic,suggestion_test_1
+2144,Звернення,Вітаю! які типи документів можна завантажувати. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_5
+2148,Звернення,Добрий день! як правильно заповнювати форму звернення,information_request,synthetic,information_request_test_1
+2153,Звернення,Добрий день! хочу відновити доступ до акаунта. Дякую.,account_issue,synthetic,account_issue_test_2
+2156,Звернення,Вітаю! надсилаю резюме на вакансію. Прошу розглянути повідомлення.,other,synthetic,other_test_5
+2157,Звернення,Добрий день! працівник завершив діалог без попередження. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_1
+2168,Звернення,після запуску бачу білий екран,technical_issue,synthetic,technical_issue_test_4
+2172,Звернення,хочу запропонувати новий дизайн сторінки. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_0
+2178,Звернення,Вітаю! бажаємо приємних вихідних. Прошу розглянути повідомлення.,other,synthetic,other_test_2
+2181,Звернення,Добрий день! працівник завершив діалог без попередження. Дякую.,complaint,synthetic,complaint_test_1
+2184,Звернення,Доброго дня. дякую за приділений час. Дякую.,other,synthetic,other_test_4
+2199,Звернення,Звертаюся до вас: чи підтримується браузер Firefox. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_2
+2200,Звернення,Доброго дня. незадоволений тим як розглянули заявку. Дякую.,complaint,synthetic,complaint_test_0
+2201,Звернення,Вітаю! хочу відновити доступ до акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_2
+2229,Звернення,Добрий день! працівник відмовився розглядати скаргу. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_3
+2230,Звернення,Добрий день! як переключити мову меню,information_request,synthetic,information_request_test_0
+2237,Звернення,Добрий день! дякую за приділений час. Дякую.,other,synthetic,other_test_4
+2252,Звернення,Добрий день! код підтвердження не приходить на телефон. Дякую.,account_issue,synthetic,account_issue_test_5
+2259,Звернення,Доброго дня. не можу провести оплату карткою. Дякую.,billing,synthetic,billing_test_5
+2264,Звернення,Звертаюся до вас: скільки часу зазвичай займає розгляд. Дякую.,information_request,synthetic,information_request_test_4
+2274,Звернення,Звертаюся до вас: як правильно заповнювати форму звернення. Дякую.,information_request,synthetic,information_request_test_1
+2279,Звернення,Вітаю! платіж відхилено банком. Дякую.,billing,synthetic,billing_test_3
+2302,Звернення,сума в рахунку не збігається з ціною. Дякую.,billing,synthetic,billing_test_0
+2312,Звернення,як правильно заповнювати форму звернення. Дякую.,information_request,synthetic,information_request_test_1
+2321,Звернення,Доброго дня. хочу запропонувати новий дизайн сторінки. Дякую.,suggestion,synthetic,suggestion_test_0
+2344,Звернення,Вітаю! як переключити мову меню. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_0
+2345,Звернення,Вітаю! не можу завершити сеанс входу,account_issue,synthetic,account_issue_test_0
+2351,Звернення,Вітаю! потрібен документ про здійснений платіж,billing,synthetic,billing_test_1
+2367,Звернення,Доброго дня. чи підтримується браузер Firefox. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_2
+2374,Звернення,Добрий день! код підтвердження не приходить на телефон,account_issue,synthetic,account_issue_test_5
+2386,Звернення,Доброго дня. хочу запропонувати новий дизайн сторінки. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_0
+2387,Звернення,Звертаюся до вас: потрібно прив’язати новий телефон до акаунта,account_issue,synthetic,account_issue_test_4
+2398,Звернення,Доброго дня. дякую за приділений час,other,synthetic,other_test_4
+2407,Звернення,Вітаю! скільки часу зазвичай займає розгляд. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_4
+2410,Звернення,як переключити мову меню,information_request,synthetic,information_request_test_0
+2423,Звернення,Звертаюся до вас: звіт формується без даних. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_3
+2428,Звернення,Вітаю! платіж завис у статусі очікування. Прошу розглянути повідомлення.,billing,synthetic,billing_test_2
+2432,Звернення,Доброго дня. варто додати можливість групового редагування. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_5
+2435,Звернення,Доброго дня. пропоную додати автоматичні звіти. Дякую.,suggestion,synthetic,suggestion_test_3
+2437,Звернення,Вітаю! зникли записи після синхронізації,technical_issue,synthetic,technical_issue_test_2
+2449,Звернення,Звертаюся до вас: незадоволений тим як розглянули заявку. Дякую.,complaint,synthetic,complaint_test_0
+2451,Звернення,Вітаю! код підтвердження не приходить на телефон. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_5
+2453,Звернення,Звертаюся до вас: потрібно оновити адресу пошти в профілі. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_1
+2459,Звернення,Звертаюся до вас: дякую за приділений час,other,synthetic,other_test_4
+2461,Звернення,Добрий день! як правильно заповнювати форму звернення. Дякую.,information_request,synthetic,information_request_test_1
+2476,Звернення,Добрий день! звіт формується без даних. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_3
+2479,Звернення,Вітаю! хотілося б бачити сповіщення на телефоні. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_2
+2482,Звернення,Доброго дня. хочу відновити доступ до акаунта. Дякую.,account_issue,synthetic,account_issue_test_2
+2497,Звернення,скільки часу зазвичай займає розгляд,information_request,synthetic,information_request_test_4
+2509,Звернення,Вітаю! прошу не враховувати випадково відправлений лист,other,synthetic,other_test_0
+2525,Звернення,мою проблему ігнорують уже тиждень. Дякую.,complaint,synthetic,complaint_test_2
+2526,Звернення,Звертаюся до вас: сума в рахунку не збігається з ціною. Прошу розглянути повідомлення.,billing,synthetic,billing_test_0
+2532,Звернення,Добрий день! як переключити мову меню. Дякую.,information_request,synthetic,information_request_test_0
+2539,Звернення,Добрий день! зникли записи після синхронізації,technical_issue,synthetic,technical_issue_test_2
+2548,Звернення,Доброго дня. прошу не враховувати випадково відправлений лист. Дякую.,other,synthetic,other_test_0
+2551,Звернення,Звертаюся до вас: платіж завис у статусі очікування,billing,synthetic,billing_test_2
+2556,Звернення,Доброго дня. сума в рахунку не збігається з ціною,billing,synthetic,billing_test_0
+2557,Звернення,Вітаю! після запуску бачу білий екран,technical_issue,synthetic,technical_issue_test_4
+2566,Звернення,Вітаю! було б добре мати компактний режим таблиці. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_4
+2578,Звернення,Доброго дня. потрібно прив’язати новий телефон до акаунта,account_issue,synthetic,account_issue_test_4
+2580,Звернення,Звертаюся до вас: як переключити мову меню. Дякую.,information_request,synthetic,information_request_test_0
+2589,Звернення,Доброго дня. прошу не враховувати випадково відправлений лист,other,synthetic,other_test_0
+2592,Звернення,Доброго дня. це тест каналу комунікації,other,synthetic,other_test_3
+2602,Звернення,Звертаюся до вас: працівник завершив діалог без попередження. Дякую.,complaint,synthetic,complaint_test_1
+2606,Звернення,Доброго дня. платіж відхилено банком. Прошу розглянути повідомлення.,billing,synthetic,billing_test_3
+2611,Звернення,Доброго дня. пошук повертає порожні результати,technical_issue,synthetic,technical_issue_test_0
+2613,Звернення,Добрий день! акаунт тимчасово недоступний через блокування. Дякую.,account_issue,synthetic,account_issue_test_3
+2626,Звернення,звіт формується без даних. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_3
+2627,Звернення,Звертаюся до вас: хотілося б бачити сповіщення на телефоні. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_2
+2638,Звернення,Добрий день! платіж завис у статусі очікування. Прошу розглянути повідомлення.,billing,synthetic,billing_test_2
+2640,Звернення,Доброго дня. це тест каналу комунікації. Прошу розглянути повідомлення.,other,synthetic,other_test_3
+2649,Звернення,Вітаю! працівник відмовився розглядати скаргу. Дякую.,complaint,synthetic,complaint_test_3
+2652,Звернення,Звертаюся до вас: хочу відновити доступ до акаунта,account_issue,synthetic,account_issue_test_2
+2664,Звернення,Доброго дня. код підтвердження не приходить на телефон,account_issue,synthetic,account_issue_test_5
+2665,Звернення,Доброго дня. сума в рахунку не збігається з ціною. Прошу розглянути повідомлення.,billing,synthetic,billing_test_0
+2674,Звернення,Вітаю! хотілося б бачити сповіщення на телефоні. Дякую.,suggestion,synthetic,suggestion_test_2
+2682,Звернення,працівник завершив діалог без попередження,complaint,synthetic,complaint_test_1
+2684,Звернення,Звертаюся до вас: код підтвердження не приходить на телефон. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_5
+2697,Звернення,Добрий день! потрібен документ про здійснений платіж. Дякую.,billing,synthetic,billing_test_1
+2698,Звернення,сума в рахунку не збігається з ціною. Прошу розглянути повідомлення.,billing,synthetic,billing_test_0
+2708,Звернення,Доброго дня. як переглянути список повідомлень. Дякую.,information_request,synthetic,information_request_test_3
+2713,Звернення,Звертаюся до вас: потрібен документ про здійснений платіж,billing,synthetic,billing_test_1
+2719,Звернення,Звертаюся до вас: було б добре мати компактний режим таблиці. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_4
+2748,Звернення,Добрий день! потрібен документ про здійснений платіж. Прошу розглянути повідомлення.,billing,synthetic,billing_test_1
+2761,Звернення,як правильно заповнювати форму звернення,information_request,synthetic,information_request_test_1
+2763,Звернення,Добрий день! помилка при відкритті документа,technical_issue,synthetic,technical_issue_test_1
+2769,Звернення,Звертаюся до вас: працівник завершив діалог без попередження. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_1
+2770,Звернення,було б добре мати компактний режим таблиці. Дякую.,suggestion,synthetic,suggestion_test_4
+2772,Звернення,як переглянути список повідомлень. Дякую.,information_request,synthetic,information_request_test_3
+2778,Звернення,Добрий день! пошук повертає порожні результати,technical_issue,synthetic,technical_issue_test_0
+2790,Звернення,Доброго дня. не можу завершити сеанс входу. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_0
+2793,Звернення,зникли записи після синхронізації. Дякую.,technical_issue,synthetic,technical_issue_test_2
+2821,Звернення,це тест каналу комунікації,other,synthetic,other_test_3
+2827,Звернення,Доброго дня. скарга залишилася без відповіді,complaint,synthetic,complaint_test_4
+2828,Звернення,Добрий день! помилка при відкритті документа. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_1
+2829,Звернення,Звертаюся до вас: платіж відхилено банком,billing,synthetic,billing_test_3
+2832,Звернення,чи підтримується браузер Firefox,information_request,synthetic,information_request_test_2
+2836,Звернення,Звертаюся до вас: було б добре мати компактний режим таблиці. Дякую.,suggestion,synthetic,suggestion_test_4
+2837,Звернення,Добрий день! пропоную додати автоматичні звіти. Дякую.,suggestion,synthetic,suggestion_test_3
+2847,Звернення,Вітаю! сервер не відповідає на запити. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_5
+2863,Звернення,надсилаю резюме на вакансію. Дякую.,other,synthetic,other_test_5
+2865,Звернення,варто додати можливість групового редагування,suggestion,synthetic,suggestion_test_5
+2867,Звернення,Звертаюся до вас: акаунт тимчасово недоступний через блокування,account_issue,synthetic,account_issue_test_3
+2879,Звернення,Вітаю! обіцяний дзвінок так і не відбувся. Дякую.,complaint,synthetic,complaint_test_5
+2901,Звернення,Звертаюся до вас: сума в рахунку не збігається з ціною. Дякую.,billing,synthetic,billing_test_0
+2909,Звернення,мою проблему ігнорують уже тиждень,complaint,synthetic,complaint_test_2
+2911,Звернення,Вітаю! платіж відхилено банком,billing,synthetic,billing_test_3
+2912,Звернення,Доброго дня. потрібен документ про здійснений платіж. Дякую.,billing,synthetic,billing_test_1
+2917,Звернення,сервер не відповідає на запити. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_5
+2935,Звернення,Вітаю! чи підтримується браузер Firefox,information_request,synthetic,information_request_test_2
+2943,Звернення,Добрий день! було б добре мати компактний режим таблиці. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_4
+2949,Звернення,Звертаюся до вас: сервер не відповідає на запити. Дякую.,technical_issue,synthetic,technical_issue_test_5
+2970,Звернення,Доброго дня. працівник відмовився розглядати скаргу. Дякую.,complaint,synthetic,complaint_test_3
+2972,Звернення,Вітаю! помилка при відкритті документа. Дякую.,technical_issue,synthetic,technical_issue_test_1
+2984,Звернення,Доброго дня. скільки часу зазвичай займає розгляд,information_request,synthetic,information_request_test_4
+2989,Звернення,потрібно оновити адресу пошти в профілі. Дякую.,account_issue,synthetic,account_issue_test_1
+2991,Звернення,Доброго дня. як переключити мову меню. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_0
+3011,Звернення,пошук повертає порожні результати,technical_issue,synthetic,technical_issue_test_0
+3014,Звернення,Вітаю! було б корисно додати шаблони звернень. Дякую.,suggestion,synthetic,suggestion_test_1
+3037,Звернення,Звертаюся до вас: хочу повідомити новину нашого колективу,other,synthetic,other_test_1
+3040,Звернення,Добрий день! потрібно прив’язати новий телефон до акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_4
+3041,Звернення,Звертаюся до вас: потрібно оновити адресу пошти в профілі,account_issue,synthetic,account_issue_test_1
+3046,Звернення,Вітаю! знижка не врахована в рахунку,billing,synthetic,billing_test_4
+3051,Звернення,працівник завершив діалог без попередження. Дякую.,complaint,synthetic,complaint_test_1
+3055,Звернення,Звертаюся до вас: обіцяний дзвінок так і не відбувся. Дякую.,complaint,synthetic,complaint_test_5
+3068,Звернення,Доброго дня. не можу завершити сеанс входу,account_issue,synthetic,account_issue_test_0
+3071,Звернення,Добрий день! не можу провести оплату карткою. Дякую.,billing,synthetic,billing_test_5
+3076,Звернення,Доброго дня. як переключити мову меню. Дякую.,information_request,synthetic,information_request_test_0
+3078,Звернення,Добрий день! хотілося б бачити сповіщення на телефоні. Дякую.,suggestion,synthetic,suggestion_test_2
+3081,Звернення,Доброго дня. бажаємо приємних вихідних. Прошу розглянути повідомлення.,other,synthetic,other_test_2
+3082,Звернення,це тест каналу комунікації. Дякую.,other,synthetic,other_test_3
+3087,Звернення,як переглянути список повідомлень. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_3
+3095,Звернення,Вітаю! надсилаю резюме на вакансію,other,synthetic,other_test_5
+3103,Звернення,Добрий день! прошу не враховувати випадково відправлений лист. Дякую.,other,synthetic,other_test_0
+3107,Звернення,Доброго дня. платіж відхилено банком,billing,synthetic,billing_test_3
+3109,Звернення,пропоную додати автоматичні звіти. Дякую.,suggestion,synthetic,suggestion_test_3
+3110,Звернення,дякую за приділений час. Дякую.,other,synthetic,other_test_4
+3115,Звернення,Добрий день! прошу не враховувати випадково відправлений лист. Прошу розглянути повідомлення.,other,synthetic,other_test_0
+3129,Звернення,Доброго дня. платіж завис у статусі очікування. Прошу розглянути повідомлення.,billing,synthetic,billing_test_2
+3141,Звернення,Доброго дня. помилка при відкритті документа. Дякую.,technical_issue,synthetic,technical_issue_test_1
+3145,Звернення,Добрий день! як переключити мову меню. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_0
+3146,Звернення,Вітаю! хочу запропонувати новий дизайн сторінки. Дякую.,suggestion,synthetic,suggestion_test_0
+3147,Звернення,Добрий день! мою проблему ігнорують уже тиждень,complaint,synthetic,complaint_test_2
+3149,Звернення,Доброго дня. як переглянути список повідомлень,information_request,synthetic,information_request_test_3
+3166,Звернення,Вітаю! не можу провести оплату карткою. Прошу розглянути повідомлення.,billing,synthetic,billing_test_5
+3172,Звернення,бажаємо приємних вихідних. Прошу розглянути повідомлення.,other,synthetic,other_test_2
+3189,Звернення,Звертаюся до вас: помилка при відкритті документа. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_1
+3194,Звернення,Доброго дня. сервер не відповідає на запити. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_5
+3196,Звернення,після запуску бачу білий екран. Дякую.,technical_issue,synthetic,technical_issue_test_4
+3199,Звернення,Звертаюся до вас: які типи документів можна завантажувати,information_request,synthetic,information_request_test_5
+3201,Звернення,Доброго дня. платіж завис у статусі очікування,billing,synthetic,billing_test_2
+3208,Звернення,Добрий день! хочу повідомити новину нашого колективу,other,synthetic,other_test_1
+3211,Звернення,Добрий день! дякую за приділений час,other,synthetic,other_test_4
+3214,Звернення,Доброго дня. мою проблему ігнорують уже тиждень. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_2
+3220,Звернення,Доброго дня. надсилаю резюме на вакансію,other,synthetic,other_test_5
+3224,Звернення,код підтвердження не приходить на телефон. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_5
+3252,Звернення,Вітаю! варто додати можливість групового редагування. Дякую.,suggestion,synthetic,suggestion_test_5
+3253,Звернення,Звертаюся до вас: код підтвердження не приходить на телефон,account_issue,synthetic,account_issue_test_5
+3255,Звернення,прошу не враховувати випадково відправлений лист. Дякую.,other,synthetic,other_test_0
+3264,Звернення,Вітаю! сума в рахунку не збігається з ціною,billing,synthetic,billing_test_0
+3267,Звернення,Звертаюся до вас: звіт формується без даних,technical_issue,synthetic,technical_issue_test_3
+3268,Звернення,Добрий день! сума в рахунку не збігається з ціною,billing,synthetic,billing_test_0
+3276,Звернення,не можу провести оплату карткою,billing,synthetic,billing_test_5
+3283,Звернення,Добрий день! як переглянути список повідомлень,information_request,synthetic,information_request_test_3
+3293,Звернення,не можу завершити сеанс входу. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_test_0
+3296,Звернення,Добрий день! працівник відмовився розглядати скаргу. Дякую.,complaint,synthetic,complaint_test_3
+3299,Звернення,Доброго дня. було б корисно додати шаблони звернень,suggestion,synthetic,suggestion_test_1
+3303,Звернення,хотілося б бачити сповіщення на телефоні. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_2
+3306,Звернення,Доброго дня. бажаємо приємних вихідних,other,synthetic,other_test_2
+3315,Звернення,Вітаю! працівник відмовився розглядати скаргу. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_3
+3329,Звернення,Звертаюся до вас: працівник відмовився розглядати скаргу. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_3
+3330,Звернення,Доброго дня. які типи документів можна завантажувати. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_5
+3331,Звернення,Добрий день! було б корисно додати шаблони звернень. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_test_1
+3332,Звернення,Звертаюся до вас: звіт формується без даних. Дякую.,technical_issue,synthetic,technical_issue_test_3
+3334,Звернення,Звертаюся до вас: сервер не відповідає на запити. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_5
+3338,Звернення,Доброго дня. скарга залишилася без відповіді. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_4
+3353,Звернення,Доброго дня. потрібно прив’язати новий телефон до акаунта. Дякую.,account_issue,synthetic,account_issue_test_4
+3356,Звернення,Вітаю! платіж завис у статусі очікування,billing,synthetic,billing_test_2
+3361,Звернення,які типи документів можна завантажувати. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_5
+3362,Звернення,Добрий день! не можу провести оплату карткою,billing,synthetic,billing_test_5
+3363,Звернення,бажаємо приємних вихідних,other,synthetic,other_test_2
+3375,Звернення,Доброго дня. як правильно заповнювати форму звернення. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_1
+3376,Звернення,Доброго дня. після запуску бачу білий екран. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_4
+3382,Звернення,Звертаюся до вас: після запуску бачу білий екран. Дякую.,technical_issue,synthetic,technical_issue_test_4
+3387,Звернення,Звертаюся до вас: після запуску бачу білий екран. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_4
+3395,Звернення,Звертаюся до вас: скільки часу зазвичай займає розгляд,information_request,synthetic,information_request_test_4
+3396,Звернення,Звертаюся до вас: платіж завис у статусі очікування. Дякую.,billing,synthetic,billing_test_2
+3415,Звернення,Звертаюся до вас: хочу запропонувати новий дизайн сторінки,suggestion,synthetic,suggestion_test_0
+3432,Звернення,Вітаю! не можу провести оплату карткою,billing,synthetic,billing_test_5
+3441,Звернення,Звертаюся до вас: потрібно оновити адресу пошти в профілі. Дякую.,account_issue,synthetic,account_issue_test_1
+3442,Звернення,Звертаюся до вас: помилка при відкритті документа,technical_issue,synthetic,technical_issue_test_1
+3447,Звернення,Звертаюся до вас: незадоволений тим як розглянули заявку. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_0
+3449,Звернення,Вітаю! звіт формується без даних. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_test_3
+3457,Звернення,Вітаю! скарга залишилася без відповіді. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_4
+3460,Звернення,Доброго дня. скільки часу зазвичай займає розгляд. Прошу розглянути повідомлення.,information_request,synthetic,information_request_test_4
+3462,Звернення,Добрий день! дякую за приділений час. Прошу розглянути повідомлення.,other,synthetic,other_test_4
+3465,Звернення,Звертаюся до вас: хотілося б бачити сповіщення на телефоні,suggestion,synthetic,suggestion_test_2
+3479,Звернення,Доброго дня. не можу завершити сеанс входу. Дякую.,account_issue,synthetic,account_issue_test_0
+3487,Звернення,Добрий день! скарга залишилася без відповіді. Прошу розглянути повідомлення.,complaint,synthetic,complaint_test_4
+3491,Звернення,Звертаюся до вас: надсилаю резюме на вакансію,other,synthetic,other_test_5
+3493,Звернення,пропоную додати автоматичні звіти,suggestion,synthetic,suggestion_test_3
+3497,Звернення,Вітаю! скільки часу зазвичай займає розгляд. Дякую.,information_request,synthetic,information_request_test_4

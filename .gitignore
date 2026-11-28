@@ -1,0 +1,35 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+backend/load_test_*.csv
+
+# Machine learning artifacts
+*.pkl
+*.joblib
+!backend/artifacts/model.joblib
+
+# IDE
+.idea/
+.vscode/
+
+# Database backups
+*.dump
+
+# Credentials and tokens
+demo_credentials.jsonl
+demo_tokens.json

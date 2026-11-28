@@ -1,0 +1,526 @@
+﻿id,title,text,category,source,group_id
+2,Звернення,Доброго дня. неприйнятний тон спілкування персоналу. Дякую.,complaint,synthetic,complaint_validation_2
+3,Звернення,Добрий день! пропоную вдосконалити мобільний інтерфейс. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_4
+8,Звернення,не зберігаються зміни у документі. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_1
+25,Звернення,Добрий день! пропоную вдосконалити мобільний інтерфейс,suggestion,synthetic,suggestion_validation_4
+36,Звернення,Добрий день! було б добре додати нічний режим. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_0
+38,Звернення,Добрий день! надсилаю інформаційний бюлетень організації. Дякую.,other,synthetic,other_validation_3
+39,Звернення,чи є версія сервісу для телефона. Дякую.,information_request,synthetic,information_request_validation_0
+41,Звернення,Звертаюся до вас: де можна прочитати умови користування. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_3
+49,Звернення,Звертаюся до вас: відео зупиняється при відтворенні. Дякую.,technical_issue,synthetic,technical_issue_validation_0
+51,Звернення,Добрий день! втратив телефон для двофакторного входу,account_issue,synthetic,account_issue_validation_1
+60,Звернення,Доброго дня. помилково сплатив зайву суму,billing,synthetic,billing_validation_2
+62,Звернення,Добрий день! як користуватися функцією експорту. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_4
+64,Звернення,Добрий день! вартість підписки нарахована неправильно. Дякую.,billing,synthetic,billing_validation_0
+74,Звернення,Вітаю! вітаю вас із днем заснування. Дякую.,other,synthetic,other_validation_2
+77,Звернення,Вітаю! було б добре додати нічний режим,suggestion,synthetic,suggestion_validation_0
+80,Звернення,Вітаю! це пробне повідомлення для перевірки зв’язку,other,synthetic,other_validation_5
+89,Звернення,Вітаю! де знайти правила обробки даних. Дякую.,information_request,synthetic,information_request_validation_2
+90,Звернення,Доброго дня. система відхиляє пароль при вході. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_4
+94,Звернення,Доброго дня. не пам’ятаю пароль від профілю,account_issue,synthetic,account_issue_validation_0
+98,Звернення,Добрий день! неприйнятний тон спілкування персоналу,complaint,synthetic,complaint_validation_2
+108,Звернення,Добрий день! хочу змінити тариф підписки. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_3
+113,Звернення,Вітаю! отримую однакові відписки замість допомоги,complaint,synthetic,complaint_validation_3
+121,Звернення,Вітаю! було б зручно зберігати налаштування фільтрів. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_5
+126,Звернення,Звертаюся до вас: не пам’ятаю пароль від профілю,account_issue,synthetic,account_issue_validation_0
+129,Звернення,Добрий день! варто передбачити голосове введення тексту,suggestion,synthetic,suggestion_validation_2
+131,Звернення,якість обслуговування мене розчарувала. Дякую.,complaint,synthetic,complaint_validation_5
+136,Звернення,Доброго дня. застосунок працює дуже повільно. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_4
+137,Звернення,Доброго дня. передаю вітання усім співробітникам. Дякую.,other,synthetic,other_validation_1
+144,Звернення,Вітаю! це пробне повідомлення для перевірки зв’язку. Прошу розглянути повідомлення.,other,synthetic,other_validation_5
+151,Звернення,Вітаю! сторінка постійно перезавантажується,technical_issue,synthetic,technical_issue_validation_3
+166,Звернення,Добрий день! пропоную покращити швидкість пошуку. Дякую.,suggestion,synthetic,suggestion_validation_1
+183,Звернення,Звертаюся до вас: помилка підтвердження електронної пошти. Дякую.,account_issue,synthetic,account_issue_validation_3
+184,Звернення,Звертаюся до вас: отримую однакові відписки замість допомоги. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_3
+187,Звернення,Вітаю! пропоную додати інтеграцію з поштою. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_3
+193,Звернення,Добрий день! вартість підписки нарахована неправильно. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_0
+196,Звернення,Добрий день! якість обслуговування мене розчарувала. Дякую.,complaint,synthetic,complaint_validation_5
+205,Звернення,Вітаю! помилка підтвердження електронної пошти. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_3
+211,Звернення,Доброго дня. відео зупиняється при відтворенні. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_0
+222,Звернення,де розташована довідка щодо налаштувань. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_5
+231,Звернення,Вітаю! таблиця показує старі дані. Дякую.,technical_issue,synthetic,technical_issue_validation_2
+250,Звернення,Вітаю! де розташована довідка щодо налаштувань. Дякую.,information_request,synthetic,information_request_validation_5
+259,Звернення,Добрий день! як користуватися функцією експорту. Дякую.,information_request,synthetic,information_request_validation_4
+268,Звернення,не пам’ятаю пароль від профілю,account_issue,synthetic,account_issue_validation_0
+274,Звернення,Вітаю! не зберігаються зміни у документі. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_1
+279,Звернення,Доброго дня. підозрюю злам мого акаунта,account_issue,synthetic,account_issue_validation_5
+281,Звернення,Добрий день! було б зручно зберігати налаштування фільтрів,suggestion,synthetic,suggestion_validation_5
+282,Звернення,Вітаю! не пам’ятаю пароль від профілю. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_0
+289,Звернення,сповіщення перестали приходити,technical_issue,synthetic,technical_issue_validation_5
+306,Звернення,Звертаюся до вас: втратив телефон для двофакторного входу. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_1
+311,Звернення,Вітаю! де описано можливості системи. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_1
+313,Звернення,Доброго дня. таблиця показує старі дані. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_2
+323,Звернення,Звертаюся до вас: неприйнятний тон спілкування персоналу. Дякую.,complaint,synthetic,complaint_validation_2
+331,Звернення,неприйнятний тон спілкування персоналу,complaint,synthetic,complaint_validation_2
+336,Звернення,Доброго дня. сторінка постійно перезавантажується. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_3
+340,Звернення,не вдається поповнити баланс,billing,synthetic,billing_validation_5
+341,Звернення,Звертаюся до вас: сторінка постійно перезавантажується,technical_issue,synthetic,technical_issue_validation_3
+346,Звернення,не отримав підтвердження переказу коштів. Дякую.,billing,synthetic,billing_validation_4
+349,Звернення,Доброго дня. таблиця показує старі дані,technical_issue,synthetic,technical_issue_validation_2
+354,Звернення,де описано можливості системи. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_1
+360,Звернення,Вітаю! було б добре додати нічний режим. Дякую.,suggestion,synthetic,suggestion_validation_0
+364,Звернення,Звертаюся до вас: хочу змінити тариф підписки. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_3
+368,Звернення,Доброго дня. надсилаю інформаційний бюлетень організації. Прошу розглянути повідомлення.,other,synthetic,other_validation_3
+377,Звернення,Звертаюся до вас: хочу оформити повернення коштів,billing,synthetic,billing_validation_1
+392,Звернення,не отримав підтвердження переказу коштів,billing,synthetic,billing_validation_4
+397,Звернення,Добрий день! не пам’ятаю пароль від профілю,account_issue,synthetic,account_issue_validation_0
+405,Звернення,Добрий день! де описано можливості системи. Дякую.,information_request,synthetic,information_request_validation_1
+407,Звернення,Доброго дня. відео зупиняється при відтворенні,technical_issue,synthetic,technical_issue_validation_0
+409,Звернення,Добрий день! не зберігаються зміни у документі,technical_issue,synthetic,technical_issue_validation_1
+436,Звернення,Вітаю! вітаю вас із днем заснування. Прошу розглянути повідомлення.,other,synthetic,other_validation_2
+438,Звернення,вартість підписки нарахована неправильно. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_0
+447,Звернення,Вітаю! варто передбачити голосове введення тексту,suggestion,synthetic,suggestion_validation_2
+448,Звернення,Звертаюся до вас: не отримав підтвердження переказу коштів. Дякую.,billing,synthetic,billing_validation_4
+452,Звернення,Доброго дня. отримую однакові відписки замість допомоги. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_3
+453,Звернення,Вітаю! сповіщення перестали приходити. Дякую.,technical_issue,synthetic,technical_issue_validation_5
+455,Звернення,Доброго дня. оператор відповів мені образливо. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_1
+456,Звернення,Доброго дня. пропоную покращити швидкість пошуку. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_1
+460,Звернення,це пробне повідомлення для перевірки зв’язку,other,synthetic,other_validation_5
+480,Звернення,Добрий день! де можна прочитати умови користування. Дякую.,information_request,synthetic,information_request_validation_3
+481,Звернення,варто передбачити голосове введення тексту. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_2
+495,Звернення,Звертаюся до вас: не зберігаються зміни у документі,technical_issue,synthetic,technical_issue_validation_1
+496,Звернення,Звертаюся до вас: пропоную покращити швидкість пошуку,suggestion,synthetic,suggestion_validation_1
+502,Звернення,Вітаю! вартість підписки нарахована неправильно,billing,synthetic,billing_validation_0
+523,Звернення,Звертаюся до вас: оператор відповів мені образливо. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_1
+540,Звернення,підозрюю злам мого акаунта,account_issue,synthetic,account_issue_validation_5
+546,Звернення,Доброго дня. де розташована довідка щодо налаштувань,information_request,synthetic,information_request_validation_5
+548,Звернення,де можна прочитати умови користування. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_3
+556,Звернення,Доброго дня. де розташована довідка щодо налаштувань. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_5
+560,Звернення,Звертаюся до вас: було б зручно зберігати налаштування фільтрів,suggestion,synthetic,suggestion_validation_5
+567,Звернення,Добрий день! втратив телефон для двофакторного входу. Дякую.,account_issue,synthetic,account_issue_validation_1
+582,Звернення,Доброго дня. пропоную вдосконалити мобільний інтерфейс. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_4
+598,Звернення,Звертаюся до вас: підозрюю злам мого акаунта,account_issue,synthetic,account_issue_validation_5
+602,Звернення,Добрий день! отримую однакові відписки замість допомоги. Дякую.,complaint,synthetic,complaint_validation_3
+618,Звернення,Добрий день! де розташована довідка щодо налаштувань,information_request,synthetic,information_request_validation_5
+620,Звернення,Звертаюся до вас: хочу змінити тариф підписки. Дякую.,billing,synthetic,billing_validation_3
+623,Звернення,Звертаюся до вас: не можу пройти реєстрацію. Дякую.,account_issue,synthetic,account_issue_validation_2
+632,Звернення,застосунок працює дуже повільно. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_4
+648,Звернення,Доброго дня. було б добре додати нічний режим,suggestion,synthetic,suggestion_validation_0
+650,Звернення,Звертаюся до вас: варто передбачити голосове введення тексту,suggestion,synthetic,suggestion_validation_2
+669,Звернення,було б добре додати нічний режим. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_0
+671,Звернення,Звертаюся до вас: оператор відповів мені образливо,complaint,synthetic,complaint_validation_1
+681,Звернення,Вітаю! де розташована довідка щодо налаштувань. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_5
+685,Звернення,хочу оформити повернення коштів. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_1
+688,Звернення,Доброго дня. втратив телефон для двофакторного входу. Дякую.,account_issue,synthetic,account_issue_validation_1
+690,Звернення,Добрий день! сторінка постійно перезавантажується. Дякую.,technical_issue,synthetic,technical_issue_validation_3
+693,Звернення,надсилаємо запрошення на презентацію. Дякую.,other,synthetic,other_validation_0
+695,Звернення,Вітаю! чи є версія сервісу для телефона. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_0
+700,Звернення,не пам’ятаю пароль від профілю. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_0
+704,Звернення,Звертаюся до вас: таблиця показує старі дані,technical_issue,synthetic,technical_issue_validation_2
+712,Звернення,Звертаюся до вас: надсилаємо запрошення на презентацію. Прошу розглянути повідомлення.,other,synthetic,other_validation_0
+717,Звернення,пропоную додати інтеграцію з поштою. Дякую.,suggestion,synthetic,suggestion_validation_3
+725,Звернення,Доброго дня. хочу оформити повернення коштів,billing,synthetic,billing_validation_1
+726,Звернення,Вітаю! це пробне повідомлення для перевірки зв’язку. Дякую.,other,synthetic,other_validation_5
+728,Звернення,Звертаюся до вас: сповіщення перестали приходити,technical_issue,synthetic,technical_issue_validation_5
+734,Звернення,Доброго дня. надсилаємо запрошення на презентацію. Дякую.,other,synthetic,other_validation_0
+736,Звернення,Добрий день! не вдається поповнити баланс. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_5
+743,Звернення,Доброго дня. якість обслуговування мене розчарувала. Дякую.,complaint,synthetic,complaint_validation_5
+746,Звернення,Добрий день! якість обслуговування мене розчарувала. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_5
+750,Звернення,Звертаюся до вас: було б добре додати нічний режим. Дякую.,suggestion,synthetic,suggestion_validation_0
+761,Звернення,де розташована довідка щодо налаштувань,information_request,synthetic,information_request_validation_5
+775,Звернення,Звертаюся до вас: втратив телефон для двофакторного входу,account_issue,synthetic,account_issue_validation_1
+790,Звернення,Доброго дня. це пробне повідомлення для перевірки зв’язку. Прошу розглянути повідомлення.,other,synthetic,other_validation_5
+802,Звернення,Добрий день! не отримав підтвердження переказу коштів. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_4
+806,Звернення,Доброго дня. підозрюю злам мого акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_5
+817,Звернення,Доброго дня. не отримав підтвердження переказу коштів. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_4
+820,Звернення,оператор відповів мені образливо. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_1
+827,Звернення,Добрий день! скаржуся на тривале очікування оператора. Дякую.,complaint,synthetic,complaint_validation_0
+833,Звернення,Звертаюся до вас: було б добре додати нічний режим,suggestion,synthetic,suggestion_validation_0
+843,Звернення,пропоную вдосконалити мобільний інтерфейс. Дякую.,suggestion,synthetic,suggestion_validation_4
+861,Звернення,Доброго дня. де можна прочитати умови користування. Дякую.,information_request,synthetic,information_request_validation_3
+863,Звернення,Добрий день! де розташована довідка щодо налаштувань. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_5
+871,Звернення,Звертаюся до вас: не можу пройти реєстрацію,account_issue,synthetic,account_issue_validation_2
+873,Звернення,скаржуся на тривале очікування оператора. Дякую.,complaint,synthetic,complaint_validation_0
+875,Звернення,Звертаюся до вас: вітаю вас із днем заснування. Прошу розглянути повідомлення.,other,synthetic,other_validation_2
+876,Звернення,Доброго дня. надсилаю анонс громадського заходу. Прошу розглянути повідомлення.,other,synthetic,other_validation_4
+884,Звернення,Добрий день! сповіщення перестали приходити,technical_issue,synthetic,technical_issue_validation_5
+885,Звернення,Доброго дня. варто передбачити голосове введення тексту. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_2
+889,Звернення,Добрий день! хочу оформити повернення коштів. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_1
+891,Звернення,втратив телефон для двофакторного входу. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_1
+902,Звернення,Вітаю! де описано можливості системи,information_request,synthetic,information_request_validation_1
+908,Звернення,Вітаю! передаю вітання усім співробітникам,other,synthetic,other_validation_1
+912,Звернення,Доброго дня. не зберігаються зміни у документі. Дякую.,technical_issue,synthetic,technical_issue_validation_1
+913,Звернення,Звертаюся до вас: чи є версія сервісу для телефона. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_0
+918,Звернення,таблиця показує старі дані. Дякую.,technical_issue,synthetic,technical_issue_validation_2
+923,Звернення,Звертаюся до вас: де можна прочитати умови користування,information_request,synthetic,information_request_validation_3
+934,Звернення,Добрий день! сповіщення перестали приходити. Дякую.,technical_issue,synthetic,technical_issue_validation_5
+938,Звернення,Добрий день! неприйнятний тон спілкування персоналу. Дякую.,complaint,synthetic,complaint_validation_2
+964,Звернення,помилково сплатив зайву суму,billing,synthetic,billing_validation_2
+965,Звернення,де розташована довідка щодо налаштувань. Дякую.,information_request,synthetic,information_request_validation_5
+976,Звернення,Вітаю! помилка підтвердження електронної пошти. Дякую.,account_issue,synthetic,account_issue_validation_3
+982,Звернення,Доброго дня. пропоную покращити швидкість пошуку,suggestion,synthetic,suggestion_validation_1
+983,Звернення,Добрий день! помилково сплатив зайву суму. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_2
+997,Звернення,Звертаюся до вас: як користуватися функцією експорту. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_4
+1005,Звернення,Добрий день! якість обслуговування мене розчарувала,complaint,synthetic,complaint_validation_5
+1007,Звернення,Звертаюся до вас: сторінка постійно перезавантажується. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_3
+1013,Звернення,Добрий день! підозрюю злам мого акаунта,account_issue,synthetic,account_issue_validation_5
+1042,Звернення,Вітаю! застосунок працює дуже повільно,technical_issue,synthetic,technical_issue_validation_4
+1072,Звернення,Добрий день! підтримка не виконує своїх обіцянок. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_4
+1075,Звернення,де знайти правила обробки даних,information_request,synthetic,information_request_validation_2
+1077,Звернення,Доброго дня. отримую однакові відписки замість допомоги. Дякую.,complaint,synthetic,complaint_validation_3
+1085,Звернення,Вітаю! отримую однакові відписки замість допомоги. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_3
+1087,Звернення,Доброго дня. помилково сплатив зайву суму. Дякую.,billing,synthetic,billing_validation_2
+1094,Звернення,Звертаюся до вас: надсилаю анонс громадського заходу,other,synthetic,other_validation_4
+1105,Звернення,Звертаюся до вас: не пам’ятаю пароль від профілю. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_0
+1108,Звернення,Звертаюся до вас: втратив телефон для двофакторного входу. Дякую.,account_issue,synthetic,account_issue_validation_1
+1109,Звернення,Звертаюся до вас: було б зручно зберігати налаштування фільтрів. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_5
+1114,Звернення,Доброго дня. не можу пройти реєстрацію. Дякую.,account_issue,synthetic,account_issue_validation_2
+1117,Звернення,таблиця показує старі дані. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_2
+1123,Звернення,Звертаюся до вас: не вдається поповнити баланс. Дякую.,billing,synthetic,billing_validation_5
+1128,Звернення,Вітаю! не отримав підтвердження переказу коштів,billing,synthetic,billing_validation_4
+1130,Звернення,Добрий день! вітаю вас із днем заснування. Дякую.,other,synthetic,other_validation_2
+1135,Звернення,Доброго дня. скаржуся на тривале очікування оператора,complaint,synthetic,complaint_validation_0
+1138,Звернення,Доброго дня. вітаю вас із днем заснування,other,synthetic,other_validation_2
+1144,Звернення,не можу пройти реєстрацію. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_2
+1146,Звернення,Вітаю! надсилаю інформаційний бюлетень організації. Прошу розглянути повідомлення.,other,synthetic,other_validation_3
+1147,Звернення,Звертаюся до вас: підозрюю злам мого акаунта. Дякую.,account_issue,synthetic,account_issue_validation_5
+1156,Звернення,де можна прочитати умови користування. Дякую.,information_request,synthetic,information_request_validation_3
+1157,Звернення,Звертаюся до вас: пропоную вдосконалити мобільний інтерфейс. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_4
+1160,Звернення,Добрий день! чи є версія сервісу для телефона. Дякую.,information_request,synthetic,information_request_validation_0
+1163,Звернення,Добрий день! сторінка постійно перезавантажується,technical_issue,synthetic,technical_issue_validation_3
+1166,Звернення,Вітаю! сповіщення перестали приходити. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_5
+1176,Звернення,підтримка не виконує своїх обіцянок,complaint,synthetic,complaint_validation_4
+1200,Звернення,передаю вітання усім співробітникам. Прошу розглянути повідомлення.,other,synthetic,other_validation_1
+1203,Звернення,Добрий день! як користуватися функцією експорту,information_request,synthetic,information_request_validation_4
+1212,Звернення,Вітаю! вартість підписки нарахована неправильно. Дякую.,billing,synthetic,billing_validation_0
+1224,Звернення,Звертаюся до вас: помилка підтвердження електронної пошти,account_issue,synthetic,account_issue_validation_3
+1228,Звернення,Добрий день! не зберігаються зміни у документі. Дякую.,technical_issue,synthetic,technical_issue_validation_1
+1232,Звернення,Звертаюся до вас: пропоную покращити швидкість пошуку. Дякую.,suggestion,synthetic,suggestion_validation_1
+1233,Звернення,Доброго дня. хочу змінити тариф підписки,billing,synthetic,billing_validation_3
+1235,Звернення,Звертаюся до вас: де розташована довідка щодо налаштувань,information_request,synthetic,information_request_validation_5
+1244,Звернення,Доброго дня. якість обслуговування мене розчарувала,complaint,synthetic,complaint_validation_5
+1250,Звернення,хочу змінити тариф підписки. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_3
+1253,Звернення,Доброго дня. як користуватися функцією експорту. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_4
+1265,Звернення,не пам’ятаю пароль від профілю. Дякую.,account_issue,synthetic,account_issue_validation_0
+1268,Звернення,Доброго дня. оператор відповів мені образливо,complaint,synthetic,complaint_validation_1
+1273,Звернення,хочу оформити повернення коштів,billing,synthetic,billing_validation_1
+1277,Звернення,Звертаюся до вас: передаю вітання усім співробітникам,other,synthetic,other_validation_1
+1281,Звернення,Вітаю! не пам’ятаю пароль від профілю,account_issue,synthetic,account_issue_validation_0
+1295,Звернення,помилково сплатив зайву суму. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_2
+1296,Звернення,Добрий день! застосунок працює дуже повільно. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_4
+1299,Звернення,Доброго дня. хочу змінити тариф підписки. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_3
+1302,Звернення,система відхиляє пароль при вході,account_issue,synthetic,account_issue_validation_4
+1305,Звернення,Вітаю! підозрюю злам мого акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_5
+1314,Звернення,надсилаю анонс громадського заходу. Прошу розглянути повідомлення.,other,synthetic,other_validation_4
+1321,Звернення,Вітаю! система відхиляє пароль при вході,account_issue,synthetic,account_issue_validation_4
+1325,Звернення,Вітаю! помилка підтвердження електронної пошти,account_issue,synthetic,account_issue_validation_3
+1332,Звернення,Добрий день! не пам’ятаю пароль від профілю. Дякую.,account_issue,synthetic,account_issue_validation_0
+1337,Звернення,де можна прочитати умови користування,information_request,synthetic,information_request_validation_3
+1351,Звернення,надсилаю інформаційний бюлетень організації. Прошу розглянути повідомлення.,other,synthetic,other_validation_3
+1359,Звернення,Звертаюся до вас: не можу пройти реєстрацію. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_2
+1367,Звернення,Вітаю! надсилаю інформаційний бюлетень організації,other,synthetic,other_validation_3
+1371,Звернення,Вітаю! надсилаю анонс громадського заходу. Прошу розглянути повідомлення.,other,synthetic,other_validation_4
+1372,Звернення,Доброго дня. вітаю вас із днем заснування. Дякую.,other,synthetic,other_validation_2
+1383,Звернення,Звертаюся до вас: де знайти правила обробки даних,information_request,synthetic,information_request_validation_2
+1385,Звернення,Доброго дня. надсилаю анонс громадського заходу. Дякую.,other,synthetic,other_validation_4
+1391,Звернення,Вітаю! надсилаю анонс громадського заходу. Дякую.,other,synthetic,other_validation_4
+1402,Звернення,Вітаю! як користуватися функцією експорту. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_4
+1407,Звернення,Добрий день! чи є версія сервісу для телефона,information_request,synthetic,information_request_validation_0
+1414,Звернення,Вітаю! надсилаємо запрошення на презентацію,other,synthetic,other_validation_0
+1419,Звернення,Звертаюся до вас: помилка підтвердження електронної пошти. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_3
+1423,Звернення,Доброго дня. де можна прочитати умови користування. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_3
+1424,Звернення,Звертаюся до вас: підтримка не виконує своїх обіцянок. Дякую.,complaint,synthetic,complaint_validation_4
+1429,Звернення,Звертаюся до вас: не вдається поповнити баланс,billing,synthetic,billing_validation_5
+1444,Звернення,Звертаюся до вас: підозрюю злам мого акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_5
+1445,Звернення,Звертаюся до вас: варто передбачити голосове введення тексту. Дякую.,suggestion,synthetic,suggestion_validation_2
+1454,Звернення,таблиця показує старі дані,technical_issue,synthetic,technical_issue_validation_2
+1455,Звернення,Звертаюся до вас: не отримав підтвердження переказу коштів. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_4
+1458,Звернення,Звертаюся до вас: де розташована довідка щодо налаштувань. Дякую.,information_request,synthetic,information_request_validation_5
+1464,Звернення,Звертаюся до вас: де описано можливості системи. Дякую.,information_request,synthetic,information_request_validation_1
+1467,Звернення,Доброго дня. не можу пройти реєстрацію. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_2
+1481,Звернення,Вітаю! передаю вітання усім співробітникам. Дякую.,other,synthetic,other_validation_1
+1489,Звернення,Звертаюся до вас: де описано можливості системи. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_1
+1496,Звернення,Вітаю! підозрюю злам мого акаунта. Дякую.,account_issue,synthetic,account_issue_validation_5
+1501,Звернення,було б добре додати нічний режим. Дякую.,suggestion,synthetic,suggestion_validation_0
+1508,Звернення,Доброго дня. пропоную покращити швидкість пошуку. Дякую.,suggestion,synthetic,suggestion_validation_1
+1510,Звернення,Звертаюся до вас: де знайти правила обробки даних. Дякую.,information_request,synthetic,information_request_validation_2
+1512,Звернення,скаржуся на тривале очікування оператора. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_0
+1521,Звернення,надсилаю анонс громадського заходу. Дякую.,other,synthetic,other_validation_4
+1525,Звернення,Доброго дня. надсилаю анонс громадського заходу,other,synthetic,other_validation_4
+1543,Звернення,Доброго дня. чи є версія сервісу для телефона,information_request,synthetic,information_request_validation_0
+1548,Звернення,Доброго дня. не можу пройти реєстрацію,account_issue,synthetic,account_issue_validation_2
+1549,Звернення,сторінка постійно перезавантажується. Дякую.,technical_issue,synthetic,technical_issue_validation_3
+1551,Звернення,Доброго дня. втратив телефон для двофакторного входу. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_1
+1558,Звернення,Добрий день! таблиця показує старі дані. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_2
+1561,Звернення,Добрий день! застосунок працює дуже повільно,technical_issue,synthetic,technical_issue_validation_4
+1562,Звернення,Доброго дня. сповіщення перестали приходити. Дякую.,technical_issue,synthetic,technical_issue_validation_5
+1565,Звернення,Добрий день! сторінка постійно перезавантажується. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_3
+1575,Звернення,Звертаюся до вас: відео зупиняється при відтворенні,technical_issue,synthetic,technical_issue_validation_0
+1576,Звернення,Вітаю! вітаю вас із днем заснування,other,synthetic,other_validation_2
+1597,Звернення,Доброго дня. де можна прочитати умови користування,information_request,synthetic,information_request_validation_3
+1603,Звернення,Звертаюся до вас: як користуватися функцією експорту. Дякую.,information_request,synthetic,information_request_validation_4
+1606,Звернення,Звертаюся до вас: не зберігаються зміни у документі. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_1
+1622,Звернення,Звертаюся до вас: це пробне повідомлення для перевірки зв’язку. Дякую.,other,synthetic,other_validation_5
+1623,Звернення,Вітаю! відео зупиняється при відтворенні. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_0
+1631,Звернення,Добрий день! пропоную покращити швидкість пошуку,suggestion,synthetic,suggestion_validation_1
+1633,Звернення,підозрюю злам мого акаунта. Дякую.,account_issue,synthetic,account_issue_validation_5
+1637,Звернення,Вітаю! сторінка постійно перезавантажується. Дякую.,technical_issue,synthetic,technical_issue_validation_3
+1643,Звернення,не можу пройти реєстрацію. Дякую.,account_issue,synthetic,account_issue_validation_2
+1644,Звернення,Вітаю! помилково сплатив зайву суму,billing,synthetic,billing_validation_2
+1656,Звернення,Звертаюся до вас: застосунок працює дуже повільно,technical_issue,synthetic,technical_issue_validation_4
+1661,Звернення,Доброго дня. було б зручно зберігати налаштування фільтрів. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_5
+1683,Звернення,Вітаю! не пам’ятаю пароль від профілю. Дякую.,account_issue,synthetic,account_issue_validation_0
+1685,Звернення,Добрий день! не вдається поповнити баланс. Дякую.,billing,synthetic,billing_validation_5
+1689,Звернення,Доброго дня. пропоную вдосконалити мобільний інтерфейс,suggestion,synthetic,suggestion_validation_4
+1693,Звернення,Доброго дня. де описано можливості системи. Дякую.,information_request,synthetic,information_request_validation_1
+1695,Звернення,Вітаю! надсилаю анонс громадського заходу,other,synthetic,other_validation_4
+1703,Звернення,Вітаю! відео зупиняється при відтворенні. Дякую.,technical_issue,synthetic,technical_issue_validation_0
+1705,Звернення,Доброго дня. хочу оформити повернення коштів. Дякую.,billing,synthetic,billing_validation_1
+1707,Звернення,Добрий день! хочу змінити тариф підписки,billing,synthetic,billing_validation_3
+1708,Звернення,Доброго дня. було б добре додати нічний режим. Дякую.,suggestion,synthetic,suggestion_validation_0
+1717,Звернення,сповіщення перестали приходити. Дякую.,technical_issue,synthetic,technical_issue_validation_5
+1732,Звернення,Звертаюся до вас: помилково сплатив зайву суму. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_2
+1752,Звернення,Звертаюся до вас: вітаю вас із днем заснування. Дякую.,other,synthetic,other_validation_2
+1764,Звернення,Добрий день! не можу пройти реєстрацію. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_2
+1767,Звернення,Добрий день! було б зручно зберігати налаштування фільтрів. Дякую.,suggestion,synthetic,suggestion_validation_5
+1772,Звернення,Добрий день! втратив телефон для двофакторного входу. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_1
+1773,Звернення,Доброго дня. пропоную додати інтеграцію з поштою. Дякую.,suggestion,synthetic,suggestion_validation_3
+1774,Звернення,Добрий день! вартість підписки нарахована неправильно,billing,synthetic,billing_validation_0
+1775,Звернення,Доброго дня. як користуватися функцією експорту. Дякую.,information_request,synthetic,information_request_validation_4
+1782,Звернення,Добрий день! передаю вітання усім співробітникам. Дякую.,other,synthetic,other_validation_1
+1786,Звернення,Доброго дня. чи є версія сервісу для телефона. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_0
+1791,Звернення,Вітаю! пропоную покращити швидкість пошуку. Дякую.,suggestion,synthetic,suggestion_validation_1
+1817,Звернення,Доброго дня. не вдається поповнити баланс. Дякую.,billing,synthetic,billing_validation_5
+1818,Звернення,Доброго дня. не отримав підтвердження переказу коштів. Дякую.,billing,synthetic,billing_validation_4
+1823,Звернення,Добрий день! помилка підтвердження електронної пошти. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_3
+1840,Звернення,Вітаю! скаржуся на тривале очікування оператора,complaint,synthetic,complaint_validation_0
+1843,Звернення,Вітаю! неприйнятний тон спілкування персоналу. Дякую.,complaint,synthetic,complaint_validation_2
+1849,Звернення,Добрий день! пропоную вдосконалити мобільний інтерфейс. Дякую.,suggestion,synthetic,suggestion_validation_4
+1852,Звернення,Вітаю! якість обслуговування мене розчарувала. Дякую.,complaint,synthetic,complaint_validation_5
+1854,Звернення,сповіщення перестали приходити. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_5
+1862,Звернення,передаю вітання усім співробітникам. Дякую.,other,synthetic,other_validation_1
+1874,Звернення,Вітаю! варто передбачити голосове введення тексту. Дякую.,suggestion,synthetic,suggestion_validation_2
+1875,Звернення,Звертаюся до вас: сторінка постійно перезавантажується. Дякую.,technical_issue,synthetic,technical_issue_validation_3
+1886,Звернення,Звертаюся до вас: пропоную додати інтеграцію з поштою. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_3
+1900,Звернення,Звертаюся до вас: сповіщення перестали приходити. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_5
+1909,Звернення,Доброго дня. вартість підписки нарахована неправильно. Дякую.,billing,synthetic,billing_validation_0
+1911,Звернення,Звертаюся до вас: пропоную вдосконалити мобільний інтерфейс,suggestion,synthetic,suggestion_validation_4
+1912,Звернення,Звертаюся до вас: де знайти правила обробки даних. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_2
+1913,Звернення,надсилаємо запрошення на презентацію. Прошу розглянути повідомлення.,other,synthetic,other_validation_0
+1918,Звернення,Добрий день! скаржуся на тривале очікування оператора. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_0
+1935,Звернення,система відхиляє пароль при вході. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_4
+1936,Звернення,Добрий день! де можна прочитати умови користування. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_3
+1942,Звернення,Добрий день! хочу оформити повернення коштів,billing,synthetic,billing_validation_1
+1950,Звернення,Звертаюся до вас: чи є версія сервісу для телефона. Дякую.,information_request,synthetic,information_request_validation_0
+1951,Звернення,Вітаю! надсилаю інформаційний бюлетень організації. Дякую.,other,synthetic,other_validation_3
+1954,Звернення,Вітаю! не отримав підтвердження переказу коштів. Дякую.,billing,synthetic,billing_validation_4
+1960,Звернення,Вітаю! помилково сплатив зайву суму. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_2
+1976,Звернення,Добрий день! система відхиляє пароль при вході. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_4
+1986,Звернення,Вітаю! хочу змінити тариф підписки. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_3
+1992,Звернення,Добрий день! отримую однакові відписки замість допомоги. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_3
+1996,Звернення,Вітаю! не зберігаються зміни у документі. Дякую.,technical_issue,synthetic,technical_issue_validation_1
+1998,Звернення,Доброго дня. надсилаю інформаційний бюлетень організації,other,synthetic,other_validation_3
+2016,Звернення,відео зупиняється при відтворенні. Дякую.,technical_issue,synthetic,technical_issue_validation_0
+2017,Звернення,Добрий день! це пробне повідомлення для перевірки зв’язку,other,synthetic,other_validation_5
+2018,Звернення,Доброго дня. неприйнятний тон спілкування персоналу,complaint,synthetic,complaint_validation_2
+2049,Звернення,це пробне повідомлення для перевірки зв’язку. Дякую.,other,synthetic,other_validation_5
+2064,Звернення,Вітаю! підтримка не виконує своїх обіцянок,complaint,synthetic,complaint_validation_4
+2070,Звернення,хочу змінити тариф підписки. Дякую.,billing,synthetic,billing_validation_3
+2079,Звернення,Вітаю! було б зручно зберігати налаштування фільтрів. Дякую.,suggestion,synthetic,suggestion_validation_5
+2082,Звернення,Добрий день! відео зупиняється при відтворенні,technical_issue,synthetic,technical_issue_validation_0
+2094,Звернення,сторінка постійно перезавантажується. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_3
+2098,Звернення,Звертаюся до вас: вартість підписки нарахована неправильно,billing,synthetic,billing_validation_0
+2107,Звернення,Доброго дня. якість обслуговування мене розчарувала. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_5
+2112,Звернення,Звертаюся до вас: надсилаю анонс громадського заходу. Прошу розглянути повідомлення.,other,synthetic,other_validation_4
+2137,Звернення,Доброго дня. не вдається поповнити баланс,billing,synthetic,billing_validation_5
+2141,Звернення,пропоную вдосконалити мобільний інтерфейс,suggestion,synthetic,suggestion_validation_4
+2143,Звернення,Доброго дня. передаю вітання усім співробітникам. Прошу розглянути повідомлення.,other,synthetic,other_validation_1
+2150,Звернення,надсилаємо запрошення на презентацію,other,synthetic,other_validation_0
+2151,Звернення,Доброго дня. надсилаємо запрошення на презентацію. Прошу розглянути повідомлення.,other,synthetic,other_validation_0
+2152,Звернення,Вітаю! де можна прочитати умови користування. Дякую.,information_request,synthetic,information_request_validation_3
+2159,Звернення,отримую однакові відписки замість допомоги. Дякую.,complaint,synthetic,complaint_validation_3
+2167,Звернення,Доброго дня. де знайти правила обробки даних. Дякую.,information_request,synthetic,information_request_validation_2
+2169,Звернення,Добрий день! не зберігаються зміни у документі. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_1
+2174,Звернення,Звертаюся до вас: сповіщення перестали приходити. Дякую.,technical_issue,synthetic,technical_issue_validation_5
+2182,Звернення,Доброго дня. де знайти правила обробки даних,information_request,synthetic,information_request_validation_2
+2186,Звернення,Доброго дня. оператор відповів мені образливо. Дякую.,complaint,synthetic,complaint_validation_1
+2187,Звернення,Доброго дня. надсилаю інформаційний бюлетень організації. Дякую.,other,synthetic,other_validation_3
+2193,Звернення,пропоную покращити швидкість пошуку,suggestion,synthetic,suggestion_validation_1
+2197,Звернення,Добрий день! не можу пройти реєстрацію. Дякую.,account_issue,synthetic,account_issue_validation_2
+2205,Звернення,Добрий день! де знайти правила обробки даних. Дякую.,information_request,synthetic,information_request_validation_2
+2206,Звернення,Добрий день! оператор відповів мені образливо,complaint,synthetic,complaint_validation_1
+2212,Звернення,Доброго дня. як користуватися функцією експорту,information_request,synthetic,information_request_validation_4
+2221,Звернення,Звертаюся до вас: підтримка не виконує своїх обіцянок. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_4
+2225,Звернення,Звертаюся до вас: як користуватися функцією експорту,information_request,synthetic,information_request_validation_4
+2238,Звернення,Звертаюся до вас: вітаю вас із днем заснування,other,synthetic,other_validation_2
+2239,Звернення,Доброго дня. сторінка постійно перезавантажується. Дякую.,technical_issue,synthetic,technical_issue_validation_3
+2246,Звернення,Доброго дня. втратив телефон для двофакторного входу,account_issue,synthetic,account_issue_validation_1
+2249,Звернення,Доброго дня. де описано можливості системи,information_request,synthetic,information_request_validation_1
+2253,Звернення,Добрий день! вітаю вас із днем заснування. Прошу розглянути повідомлення.,other,synthetic,other_validation_2
+2255,Звернення,підтримка не виконує своїх обіцянок. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_4
+2256,Звернення,Вітаю! хочу змінити тариф підписки. Дякую.,billing,synthetic,billing_validation_3
+2263,Звернення,Доброго дня. застосунок працює дуже повільно. Дякую.,technical_issue,synthetic,technical_issue_validation_4
+2270,Звернення,де описано можливості системи,information_request,synthetic,information_request_validation_1
+2271,Звернення,Добрий день! підозрюю злам мого акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_5
+2272,Звернення,чи є версія сервісу для телефона,information_request,synthetic,information_request_validation_0
+2276,Звернення,де знайти правила обробки даних. Дякую.,information_request,synthetic,information_request_validation_2
+2285,Звернення,Вітаю! якість обслуговування мене розчарувала,complaint,synthetic,complaint_validation_5
+2291,Звернення,Вітаю! втратив телефон для двофакторного входу,account_issue,synthetic,account_issue_validation_1
+2303,Звернення,Звертаюся до вас: застосунок працює дуже повільно. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_4
+2305,Звернення,Добрий день! відео зупиняється при відтворенні. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_0
+2309,Звернення,надсилаю анонс громадського заходу,other,synthetic,other_validation_4
+2318,Звернення,Доброго дня. пропоную додати інтеграцію з поштою. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_3
+2324,Звернення,Звертаюся до вас: таблиця показує старі дані. Дякую.,technical_issue,synthetic,technical_issue_validation_2
+2326,Звернення,Звертаюся до вас: підтримка не виконує своїх обіцянок,complaint,synthetic,complaint_validation_4
+2332,Звернення,Вітаю! якість обслуговування мене розчарувала. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_5
+2333,Звернення,Звертаюся до вас: система відхиляє пароль при вході. Дякую.,account_issue,synthetic,account_issue_validation_4
+2340,Звернення,пропоную покращити швидкість пошуку. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_1
+2342,Звернення,Звертаюся до вас: вартість підписки нарахована неправильно. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_0
+2347,Звернення,Доброго дня. вартість підписки нарахована неправильно. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_0
+2364,Звернення,не отримав підтвердження переказу коштів. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_4
+2381,Звернення,Доброго дня. варто передбачити голосове введення тексту. Дякую.,suggestion,synthetic,suggestion_validation_2
+2383,Звернення,скаржуся на тривале очікування оператора,complaint,synthetic,complaint_validation_0
+2391,Звернення,оператор відповів мені образливо,complaint,synthetic,complaint_validation_1
+2400,Звернення,помилково сплатив зайву суму. Дякую.,billing,synthetic,billing_validation_2
+2402,Звернення,Звертаюся до вас: не вдається поповнити баланс. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_5
+2406,Звернення,Добрий день! помилка підтвердження електронної пошти. Дякую.,account_issue,synthetic,account_issue_validation_3
+2412,Звернення,Добрий день! де описано можливості системи,information_request,synthetic,information_request_validation_1
+2440,Звернення,Доброго дня. таблиця показує старі дані. Дякую.,technical_issue,synthetic,technical_issue_validation_2
+2441,Звернення,Вітаю! хочу оформити повернення коштів. Дякую.,billing,synthetic,billing_validation_1
+2447,Звернення,Добрий день! система відхиляє пароль при вході,account_issue,synthetic,account_issue_validation_4
+2458,Звернення,Доброго дня. пропоную вдосконалити мобільний інтерфейс. Дякую.,suggestion,synthetic,suggestion_validation_4
+2460,Звернення,Добрий день! чи є версія сервісу для телефона. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_0
+2466,Звернення,Добрий день! хочу змінити тариф підписки. Дякую.,billing,synthetic,billing_validation_3
+2501,Звернення,Доброго дня. отримую однакові відписки замість допомоги,complaint,synthetic,complaint_validation_3
+2502,Звернення,Звертаюся до вас: надсилаємо запрошення на презентацію,other,synthetic,other_validation_0
+2503,Звернення,Вітаю! скаржуся на тривале очікування оператора. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_0
+2508,Звернення,Добрий день! було б добре додати нічний режим. Дякую.,suggestion,synthetic,suggestion_validation_0
+2510,Звернення,Звертаюся до вас: де розташована довідка щодо налаштувань. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_5
+2512,Звернення,варто передбачити голосове введення тексту. Дякую.,suggestion,synthetic,suggestion_validation_2
+2515,Звернення,Звертаюся до вас: надсилаємо запрошення на презентацію. Дякую.,other,synthetic,other_validation_0
+2516,Звернення,Доброго дня. було б зручно зберігати налаштування фільтрів,suggestion,synthetic,suggestion_validation_5
+2533,Звернення,система відхиляє пароль при вході. Дякую.,account_issue,synthetic,account_issue_validation_4
+2543,Звернення,Доброго дня. надсилаємо запрошення на презентацію,other,synthetic,other_validation_0
+2550,Звернення,Звертаюся до вас: пропоную додати інтеграцію з поштою,suggestion,synthetic,suggestion_validation_3
+2560,Звернення,Звертаюся до вас: отримую однакові відписки замість допомоги,complaint,synthetic,complaint_validation_3
+2561,Звернення,Звертаюся до вас: це пробне повідомлення для перевірки зв’язку. Прошу розглянути повідомлення.,other,synthetic,other_validation_5
+2562,Звернення,Доброго дня. вітаю вас із днем заснування. Прошу розглянути повідомлення.,other,synthetic,other_validation_2
+2572,Звернення,Вітаю! де описано можливості системи. Дякую.,information_request,synthetic,information_request_validation_1
+2573,Звернення,Добрий день! підтримка не виконує своїх обіцянок,complaint,synthetic,complaint_validation_4
+2579,Звернення,Доброго дня. хочу змінити тариф підписки. Дякую.,billing,synthetic,billing_validation_3
+2596,Звернення,було б зручно зберігати налаштування фільтрів. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_5
+2615,Звернення,Вітаю! втратив телефон для двофакторного входу. Дякую.,account_issue,synthetic,account_issue_validation_1
+2621,Звернення,Вітаю! система відхиляє пароль при вході. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_4
+2624,Звернення,Добрий день! не вдається поповнити баланс,billing,synthetic,billing_validation_5
+2643,Звернення,Звертаюся до вас: отримую однакові відписки замість допомоги. Дякую.,complaint,synthetic,complaint_validation_3
+2647,Звернення,Вітаю! хочу оформити повернення коштів,billing,synthetic,billing_validation_1
+2654,Звернення,помилка підтвердження електронної пошти,account_issue,synthetic,account_issue_validation_3
+2659,Звернення,відео зупиняється при відтворенні. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_0
+2663,Звернення,Вітаю! не можу пройти реєстрацію,account_issue,synthetic,account_issue_validation_2
+2672,Звернення,Звертаюся до вас: якість обслуговування мене розчарувала. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_5
+2673,Звернення,Вітаю! неприйнятний тон спілкування персоналу. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_2
+2686,Звернення,Вітаю! застосунок працює дуже повільно. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_4
+2689,Звернення,Звертаюся до вас: було б добре додати нічний режим. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_0
+2701,Звернення,хочу змінити тариф підписки,billing,synthetic,billing_validation_3
+2716,Звернення,Звертаюся до вас: не отримав підтвердження переказу коштів,billing,synthetic,billing_validation_4
+2718,Звернення,Доброго дня. система відхиляє пароль при вході,account_issue,synthetic,account_issue_validation_4
+2725,Звернення,Вітаю! де можна прочитати умови користування,information_request,synthetic,information_request_validation_3
+2728,Звернення,Добрий день! надсилаю анонс громадського заходу. Прошу розглянути повідомлення.,other,synthetic,other_validation_4
+2733,Звернення,Добрий день! де знайти правила обробки даних,information_request,synthetic,information_request_validation_2
+2738,Звернення,Вітаю! сторінка постійно перезавантажується. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_3
+2743,Звернення,Вітаю! де знайти правила обробки даних,information_request,synthetic,information_request_validation_2
+2752,Звернення,Добрий день! надсилаємо запрошення на презентацію. Прошу розглянути повідомлення.,other,synthetic,other_validation_0
+2758,Звернення,Вітаю! відео зупиняється при відтворенні,technical_issue,synthetic,technical_issue_validation_0
+2782,Звернення,Добрий день! помилка підтвердження електронної пошти,account_issue,synthetic,account_issue_validation_3
+2789,Звернення,Добрий день! не можу пройти реєстрацію,account_issue,synthetic,account_issue_validation_2
+2794,Звернення,Доброго дня. чи є версія сервісу для телефона. Дякую.,information_request,synthetic,information_request_validation_0
+2816,Звернення,Добрий день! де можна прочитати умови користування,information_request,synthetic,information_request_validation_3
+2819,Звернення,Вітаю! де розташована довідка щодо налаштувань,information_request,synthetic,information_request_validation_5
+2831,Звернення,Доброго дня. не вдається поповнити баланс. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_5
+2834,Звернення,Доброго дня. передаю вітання усім співробітникам,other,synthetic,other_validation_1
+2840,Звернення,Вітаю! оператор відповів мені образливо. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_1
+2843,Звернення,підтримка не виконує своїх обіцянок. Дякую.,complaint,synthetic,complaint_validation_4
+2851,Звернення,Доброго дня. підтримка не виконує своїх обіцянок,complaint,synthetic,complaint_validation_4
+2852,Звернення,Доброго дня. не зберігаються зміни у документі,technical_issue,synthetic,technical_issue_validation_1
+2853,Звернення,Вітаю! варто передбачити голосове введення тексту. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_2
+2857,Звернення,Добрий день! передаю вітання усім співробітникам,other,synthetic,other_validation_1
+2902,Звернення,Доброго дня. застосунок працює дуже повільно,technical_issue,synthetic,technical_issue_validation_4
+2906,Звернення,Звертаюся до вас: неприйнятний тон спілкування персоналу. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_2
+2913,Звернення,Добрий день! варто передбачити голосове введення тексту. Дякую.,suggestion,synthetic,suggestion_validation_2
+2914,Звернення,Добрий день! пропоную додати інтеграцію з поштою,suggestion,synthetic,suggestion_validation_3
+2923,Звернення,не зберігаються зміни у документі,technical_issue,synthetic,technical_issue_validation_1
+2933,Звернення,Звертаюся до вас: це пробне повідомлення для перевірки зв’язку,other,synthetic,other_validation_5
+2939,Звернення,Вітаю! отримую однакові відписки замість допомоги. Дякую.,complaint,synthetic,complaint_validation_3
+2942,Звернення,Доброго дня. сповіщення перестали приходити,technical_issue,synthetic,technical_issue_validation_5
+2964,Звернення,Звертаюся до вас: не зберігаються зміни у документі. Дякую.,technical_issue,synthetic,technical_issue_validation_1
+2974,Звернення,Звертаюся до вас: надсилаю інформаційний бюлетень організації,other,synthetic,other_validation_3
+2975,Звернення,якість обслуговування мене розчарувала,complaint,synthetic,complaint_validation_5
+2990,Звернення,Вітаю! пропоную додати інтеграцію з поштою. Дякую.,suggestion,synthetic,suggestion_validation_3
+3000,Звернення,Доброго дня. підозрюю злам мого акаунта. Дякую.,account_issue,synthetic,account_issue_validation_5
+3004,Звернення,Добрий день! пропоную додати інтеграцію з поштою. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_3
+3006,Звернення,Добрий день! оператор відповів мені образливо. Дякую.,complaint,synthetic,complaint_validation_1
+3008,Звернення,Доброго дня. скаржуся на тривале очікування оператора. Дякую.,complaint,synthetic,complaint_validation_0
+3012,Звернення,Вітаю! оператор відповів мені образливо. Дякую.,complaint,synthetic,complaint_validation_1
+3016,Звернення,Добрий день! не пам’ятаю пароль від профілю. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_0
+3048,Звернення,Вітаю! було б зручно зберігати налаштування фільтрів,suggestion,synthetic,suggestion_validation_5
+3049,Звернення,пропоную вдосконалити мобільний інтерфейс. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_4
+3050,Звернення,Звертаюся до вас: було б зручно зберігати налаштування фільтрів. Дякую.,suggestion,synthetic,suggestion_validation_5
+3052,Звернення,Звертаюся до вас: застосунок працює дуже повільно. Дякую.,technical_issue,synthetic,technical_issue_validation_4
+3061,Звернення,Доброго дня. помилка підтвердження електронної пошти,account_issue,synthetic,account_issue_validation_3
+3065,Звернення,неприйнятний тон спілкування персоналу. Дякую.,complaint,synthetic,complaint_validation_2
+3067,Звернення,Добрий день! пропоную покращити швидкість пошуку. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_1
+3069,Звернення,було б зручно зберігати налаштування фільтрів. Дякую.,suggestion,synthetic,suggestion_validation_5
+3091,Звернення,помилка підтвердження електронної пошти. Дякую.,account_issue,synthetic,account_issue_validation_3
+3101,Звернення,Доброго дня. помилка підтвердження електронної пошти. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_3
+3108,Звернення,не вдається поповнити баланс. Дякую.,billing,synthetic,billing_validation_5
+3118,Звернення,вітаю вас із днем заснування,other,synthetic,other_validation_2
+3121,Звернення,вартість підписки нарахована неправильно,billing,synthetic,billing_validation_0
+3126,Звернення,отримую однакові відписки замість допомоги,complaint,synthetic,complaint_validation_3
+3127,Звернення,не вдається поповнити баланс. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_5
+3128,Звернення,Вітаю! як користуватися функцією експорту. Дякую.,information_request,synthetic,information_request_validation_4
+3132,Звернення,Вітаю! де знайти правила обробки даних. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_2
+3134,Звернення,як користуватися функцією експорту. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_4
+3151,Звернення,Вітаю! пропоную вдосконалити мобільний інтерфейс. Дякую.,suggestion,synthetic,suggestion_validation_4
+3152,Звернення,Доброго дня. де описано можливості системи. Прошу розглянути повідомлення.,information_request,synthetic,information_request_validation_1
+3156,Звернення,Доброго дня. помилково сплатив зайву суму. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_2
+3160,Звернення,надсилаю інформаційний бюлетень організації. Дякую.,other,synthetic,other_validation_3
+3161,Звернення,Звертаюся до вас: відео зупиняється при відтворенні. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_0
+3162,Звернення,Звертаюся до вас: скаржуся на тривале очікування оператора. Дякую.,complaint,synthetic,complaint_validation_0
+3165,Звернення,Доброго дня. було б добре додати нічний режим. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_0
+3168,Звернення,Звертаюся до вас: пропоную додати інтеграцію з поштою. Дякую.,suggestion,synthetic,suggestion_validation_3
+3182,Звернення,Вітаю! передаю вітання усім співробітникам. Прошу розглянути повідомлення.,other,synthetic,other_validation_1
+3183,Звернення,хочу оформити повернення коштів. Дякую.,billing,synthetic,billing_validation_1
+3191,Звернення,Вітаю! чи є версія сервісу для телефона,information_request,synthetic,information_request_validation_0
+3193,Звернення,Добрий день! варто передбачити голосове введення тексту. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_2
+3205,Звернення,Добрий день! підтримка не виконує своїх обіцянок. Дякую.,complaint,synthetic,complaint_validation_4
+3232,Звернення,Вітаю! оператор відповів мені образливо,complaint,synthetic,complaint_validation_1
+3234,Звернення,Добрий день! система відхиляє пароль при вході. Дякую.,account_issue,synthetic,account_issue_validation_4
+3242,Звернення,Вітаю! помилково сплатив зайву суму. Дякую.,billing,synthetic,billing_validation_2
+3243,Звернення,Звертаюся до вас: скаржуся на тривале очікування оператора,complaint,synthetic,complaint_validation_0
+3244,Звернення,Звертаюся до вас: передаю вітання усім співробітникам. Прошу розглянути повідомлення.,other,synthetic,other_validation_1
+3250,Звернення,Звертаюся до вас: якість обслуговування мене розчарувала,complaint,synthetic,complaint_validation_5
+3257,Звернення,Добрий день! це пробне повідомлення для перевірки зв’язку. Дякую.,other,synthetic,other_validation_5
+3265,Звернення,надсилаю інформаційний бюлетень організації,other,synthetic,other_validation_3
+3275,Звернення,Добрий день! помилково сплатив зайву суму. Дякую.,billing,synthetic,billing_validation_2
+3285,Звернення,Вітаю! скаржуся на тривале очікування оператора. Дякую.,complaint,synthetic,complaint_validation_0
+3288,Звернення,Доброго дня. не отримав підтвердження переказу коштів,billing,synthetic,billing_validation_4
+3289,Звернення,Добрий день! таблиця показує старі дані. Дякую.,technical_issue,synthetic,technical_issue_validation_2
+3292,Звернення,Вітаю! застосунок працює дуже повільно. Дякую.,technical_issue,synthetic,technical_issue_validation_4
+3294,Звернення,Вітаю! пропоную покращити швидкість пошуку,suggestion,synthetic,suggestion_validation_1
+3298,Звернення,Доброго дня. це пробне повідомлення для перевірки зв’язку. Дякую.,other,synthetic,other_validation_5
+3300,Звернення,оператор відповів мені образливо. Дякую.,complaint,synthetic,complaint_validation_1
+3301,Звернення,пропоную додати інтеграцію з поштою. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_3
+3302,Звернення,Вітаю! не вдається поповнити баланс,billing,synthetic,billing_validation_5
+3310,Звернення,де описано можливості системи. Дякую.,information_request,synthetic,information_request_validation_1
+3311,Звернення,Добрий день! це пробне повідомлення для перевірки зв’язку. Прошу розглянути повідомлення.,other,synthetic,other_validation_5
+3317,Звернення,Добрий день! передаю вітання усім співробітникам. Прошу розглянути повідомлення.,other,synthetic,other_validation_1
+3324,Звернення,Вітаю! надсилаємо запрошення на презентацію. Дякую.,other,synthetic,other_validation_0
+3326,Звернення,Доброго дня. пропоную додати інтеграцію з поштою,suggestion,synthetic,suggestion_validation_3
+3360,Звернення,Доброго дня. неприйнятний тон спілкування персоналу. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_2
+3373,Звернення,Добрий день! таблиця показує старі дані,technical_issue,synthetic,technical_issue_validation_2
+3385,Звернення,вартість підписки нарахована неправильно. Дякую.,billing,synthetic,billing_validation_0
+3399,Звернення,втратив телефон для двофакторного входу,account_issue,synthetic,account_issue_validation_1
+3403,Звернення,Вітаю! пропоную покращити швидкість пошуку. Прошу розглянути повідомлення.,suggestion,synthetic,suggestion_validation_1
+3405,Звернення,неприйнятний тон спілкування персоналу. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_2
+3406,Звернення,Доброго дня. не зберігаються зміни у документі. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_1
+3407,Звернення,Вітаю! система відхиляє пароль при вході. Дякую.,account_issue,synthetic,account_issue_validation_4
+3422,Звернення,Доброго дня. сповіщення перестали приходити. Прошу розглянути повідомлення.,technical_issue,synthetic,technical_issue_validation_5
+3427,Звернення,Звертаюся до вас: надсилаю інформаційний бюлетень організації. Дякую.,other,synthetic,other_validation_3
+3428,Звернення,Доброго дня. хочу оформити повернення коштів. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_1
+3439,Звернення,Доброго дня. підтримка не виконує своїх обіцянок. Прошу розглянути повідомлення.,complaint,synthetic,complaint_validation_4
+3440,Звернення,підозрюю злам мого акаунта. Прошу розглянути повідомлення.,account_issue,synthetic,account_issue_validation_5
+3444,Звернення,було б зручно зберігати налаштування фільтрів,suggestion,synthetic,suggestion_validation_5
+3450,Звернення,Звертаюся до вас: хочу оформити повернення коштів. Дякую.,billing,synthetic,billing_validation_1
+3451,Звернення,Добрий день! надсилаю інформаційний бюлетень організації,other,synthetic,other_validation_3
+3453,Звернення,Вітаю! хочу оформити повернення коштів. Прошу розглянути повідомлення.,billing,synthetic,billing_validation_1
+3490,Звернення,Вітаю! пропоную додати інтеграцію з поштою,suggestion,synthetic,suggestion_validation_3
